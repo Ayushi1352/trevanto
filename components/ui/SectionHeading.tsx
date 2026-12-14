@@ -18,10 +18,10 @@ export const SectionHeading = ({ data, light }: Props) => (
       {data.title} <span className={light ? "text-[var(--color-blush)]" : "text-[var(--color-text-muted)]"}>{data.titleHighlight}</span>
     </h2>
     {(data.text || (data.buttonText && data.buttonUrl)) && (
-      <div className="lg:w-[27rem] lg:shrink-0 lg:pt-2">
+      <div className={`${!data.text ? "hidden lg:block " : ""}lg:w-[27rem] lg:shrink-0 lg:pt-2`}>
         {data.text && <p className={`${bodyText} ${light ? "!text-[var(--color-white-80)]" : ""}`}>{data.text}</p>}
         {data.buttonText && data.buttonUrl && (
-          <Link href={data.buttonUrl} className={`${textLink} inline-block ${data.text ? "mt-3" : ""} ${light ? "!text-[var(--color-white)] !decoration-[var(--color-blush)]" : ""}`}>
+          <Link href={data.buttonUrl} className={`${textLink} hidden lg:inline-block ${data.text ? "mt-3" : ""} ${light ? "!text-[var(--color-white)] !decoration-[var(--color-blush)]" : ""}`}>
             {data.buttonText}
           </Link>
         )}
@@ -29,3 +29,16 @@ export const SectionHeading = ({ data, light }: Props) => (
     )}
   </div>
 );
+
+/** Bottom section link shown on phones and tablets, where SectionHeading hides its top-right link */
+export const SectionMobileLink = ({ data, light }: Props) => {
+  if (!data.buttonText || !data.buttonUrl) return null;
+
+  return (
+    <div data-reveal className="mt-7 lg:hidden">
+      <Link href={data.buttonUrl} className={`${textLink} inline-block ${light ? "!text-[var(--color-white)] !decoration-[var(--color-blush)]" : ""}`}>
+        {data.buttonText}
+      </Link>
+    </div>
+  );
+};

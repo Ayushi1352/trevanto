@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { JourneyData } from "@/types/templates.types";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
 import { bodyText, cardTitle, container, sectionSpace, toneClass, type Tone } from "@/components/ui/classes";
 
 type Props = {
@@ -35,6 +35,7 @@ export const Journey = ({ data, tone = "main" }: Props) => {
             </li>
           ))}
         </ol>
+        <SectionMobileLink data={data} />
       </div>
     </section>
   );

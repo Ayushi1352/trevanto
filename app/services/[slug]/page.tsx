@@ -5,6 +5,7 @@ import type { TrevantoTemplateData } from "@/types/templates.types";
 import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { ServiceOverview } from "@/components/sections/ServiceOverview";
+import { ServiceFigures } from "@/components/sections/ServiceFigures";
 import { Process } from "@/components/sections/Process";
 import { Services } from "@/components/sections/Services";
 
@@ -31,6 +32,7 @@ export default async function ServiceDetailsPage({ params }: PageProps<"/service
     <main className="flex-1">
       <Breadcrumb data={commonData.serviceDetailBreadcrumb} globalUI={commonData.globalUI} />
       <ServiceOverview data={sectionData.ServiceOverview?.variants?.TravelServiceOverview1} />
+      <ServiceFigures data={sectionData.ServiceFigures?.variants?.TravelServiceFigures1} />
       <Process data={sectionData.Process?.variants?.TravelProcess1} tone="tint" />
       <Services data={sectionData.Services?.variants?.TravelServices2} items={sectionData.Services?.variants?.TravelServices1?.items} />
     </main>

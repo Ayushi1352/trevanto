@@ -1,41 +1,22 @@
 import Image from "next/image";
 import type { ReviewItem, ReviewsData } from "@/types/templates.types";
-import { bodyText, container, sectionSpace, smallText, titleClass, toneClass } from "@/components/ui/classes";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { container, sectionSpace, smallText, toneClass } from "@/components/ui/classes";
 
 type Props = {
   data?: ReviewsData;
   items?: ReviewItem[];
 };
 
-/** The reviews page: the average and the four scores drawn as bars, then every review with its trip, three in a row */
+/** The reviews page: the heading and every review with its trip, three in a row */
 export const Reviews = ({ data, items = [] }: Props) => {
   if (!data) return null;
 
   return (
-    <>
-      <section className={`${toneClass.main} ${sectionSpace}`}>
-        <div className={`${container} grid gap-8 lg:grid-cols-2 lg:items-end lg:gap-16`}>
-          <div>
-            <h2 className={titleClass}>
-              {data.title} <span className="text-[var(--color-text-muted)]">{data.titleHighlight}</span>
-            </h2>
-            <p className={`${bodyText} mt-4 max-w-[34rem]`}>{data.text}</p>
-          </div>
-          <dl className="space-y-3.5">
-            {data.scores.map((score) => (
-              <div key={score.id} className="grid grid-cols-[9.5rem_1fr_2rem] items-center gap-4 text-[0.98rem] sm:grid-cols-[11rem_1fr_2rem]">
-                <dt className="text-[var(--color-text)]">{score.label}</dt>
-                <dd aria-hidden="true" className="h-2 bg-[var(--color-season-quiet)]">
-                  <span className="block h-full bg-[var(--color-brand)]" style={{ width: `${(score.value / data.maxScore) * 100}%` }} />
-                </dd>
-                <dd className="text-right font-semibold text-[var(--color-ink)]">{score.value.toFixed(1)}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-      <section className={`${toneClass.tint} ${sectionSpace}`}>
-        <ul className={`${container} grid gap-5 sm:grid-cols-2 lg:grid-cols-3`}>
+    <section className={`${toneClass.tint} ${sectionSpace}`}>
+      <div className={container}>
+        <SectionHeading data={data} />
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item) => (
             <li key={item.id} data-reveal className="flex flex-col bg-[var(--card)]">
               <div className="relative aspect-[16/8] overflow-hidden">
@@ -57,7 +38,7 @@ export const Reviews = ({ data, items = [] }: Props) => {
             </li>
           ))}
         </ul>
-      </section>
-    </>
+      </div>
+    </section>
   );
 };

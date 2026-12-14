@@ -18,7 +18,7 @@ export const HeroSection = ({ data }: Props) => {
     <section className="bg-[var(--color-bg-main)] pb-[var(--section-gap)] pt-8 sm:pt-10">
       <div className={container}>
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
-          <h1 className="text-balance font-display text-[2.55rem] font-medium leading-[1] tracking-[-0.045em] text-[var(--color-ink)] sm:text-[4rem] lg:w-[54rem] lg:text-[4.9rem]">{data.title}</h1>
+          <h1 className="text-balance font-display text-[clamp(1.6rem,6.5vw,2.2rem)] font-medium leading-[1.06] tracking-[-0.045em] text-[var(--color-ink)] sm:text-[2.9rem] lg:w-[54rem] lg:text-[4.9rem] lg:leading-[1]">{data.title}</h1>
           <p className="max-w-[34rem] text-pretty text-[1.05rem] leading-[1.6] text-[var(--color-text-soft)] lg:max-w-[22rem] lg:pb-2">{data.text}</p>
         </div>
 

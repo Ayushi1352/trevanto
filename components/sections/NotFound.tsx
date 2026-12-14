@@ -16,7 +16,7 @@ export const NotFound = ({ data }: Props) => {
       <div className={`${container} grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-16`}>
         <div>
           <p className="text-[1.05rem] font-semibold text-[var(--color-brand)]">{data.code}</p>
-          <h1 className="mt-2 text-balance font-display text-[2.4rem] font-medium leading-[1.04] tracking-[-0.04em] text-[var(--color-ink)] sm:text-[3.4rem] lg:text-[4.2rem]">
+          <h1 className="mt-2 text-balance font-display text-[clamp(1.6rem,6vw,2.2rem)] font-medium leading-[1.08] tracking-[-0.04em] text-[var(--color-ink)] sm:text-[2.8rem] lg:text-[4.2rem] lg:leading-[1.04]">
             {data.title} <span className="text-[var(--color-text-muted)]">{data.titleHighlight}</span>
           </h1>
           <p className="mt-4 text-[1.05rem] leading-[1.6] text-[var(--color-text-soft)]">{data.text}</p>

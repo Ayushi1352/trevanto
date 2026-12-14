@@ -1,6 +1,6 @@
 import type { TripTypeItem, TripTypesData } from "@/types/templates.types";
 import { PhotoCard } from "@/components/ui/PhotoCard";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
 import { container, sectionSpace, toneClass, type Tone } from "@/components/ui/classes";
 
 type Props = {
@@ -26,6 +26,7 @@ export const TripTypes = ({ data, items = [], limit, tone = "main" }: Props) => 
             </li>
           ))}
         </ul>
+        <SectionMobileLink data={data} />
       </div>
     </section>
   );

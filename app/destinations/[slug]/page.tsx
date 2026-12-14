@@ -5,9 +5,9 @@ import type { TrevantoTemplateData } from "@/types/templates.types";
 import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { DestinationDetail } from "@/components/sections/DestinationDetail";
-import { Regions } from "@/components/sections/Regions";
-import { Journey } from "@/components/sections/Journey";
-import { Packages } from "@/components/sections/Packages";
+import { DestinationHighlights } from "@/components/sections/DestinationHighlights";
+import { DestinationTips } from "@/components/sections/DestinationTips";
+import { Destinations } from "@/components/sections/Destinations";
 
 // One common detail page for every country: every card links to the same page, the only slug.
 export const metadata: Metadata = { ...(rawData as TrevantoTemplateData).common.destinationDetailBreadcrumb?.seo };
@@ -31,10 +31,10 @@ export default async function DestinationDetailsPage({ params }: PageProps<"/des
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.destinationDetailBreadcrumb} globalUI={commonData.globalUI} />
-      <DestinationDetail data={sectionData.DestinationDetail?.variants?.TravelDestinationDetail1} destination={sectionData.Destinations?.variants?.TravelDestinations1?.items?.[0]} season={sectionData.SeasonChart?.variants?.TravelSeasonChart1} />
-      <Regions data={sectionData.Regions?.variants?.TravelRegions1} tone="tint" />
-      <Journey data={sectionData.Journey?.variants?.TravelJourney1} />
-      <Packages data={sectionData.Packages?.variants?.TravelPackages5} items={sectionData.Packages?.variants?.TravelPackages1?.items} tone="tint" />
+      <DestinationDetail data={sectionData.DestinationDetail?.variants?.TravelDestinationDetail1} />
+      <DestinationHighlights data={sectionData.DestinationHighlights?.variants?.TravelDestinationHighlights1} tone="tint" />
+      <DestinationTips data={sectionData.DestinationTips?.variants?.TravelDestinationTips1} />
+      <Destinations data={sectionData.Destinations?.variants?.TravelDestinations3} items={sectionData.Destinations?.variants?.TravelDestinations1?.items} tone="tint" />
     </main>
   );
 }

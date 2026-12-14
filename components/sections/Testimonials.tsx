@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import type { TestimonialsData } from "@/types/templates.types";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
 import { container, sectionSpace, toneClass, type Tone } from "@/components/ui/classes";
 
 type Props = {
@@ -59,6 +59,7 @@ export const Testimonials = ({ data, tone = "main" }: Props) => {
             </ul>
           </div>
         </div>
+        <SectionMobileLink data={data} />
       </div>
     </section>
   );

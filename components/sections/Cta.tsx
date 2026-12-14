@@ -16,8 +16,8 @@ export const Cta = ({ data, tone = "main" }: Props) => {
     <section className={`${toneClass[tone]} ${sectionSpace}`}>
       <div className={container}>
         <div data-reveal className="grid bg-[var(--color-brand)] text-[var(--color-white)] lg:grid-cols-[1.5fr_1fr]">
-          <div className="p-6 sm:p-10 lg:p-14">
-            <h2 className="text-balance font-display text-[1.9rem] font-medium leading-[1.1] tracking-[-0.035em] sm:text-[2.5rem] lg:text-[3.1rem]">{data.title}</h2>
+          <div className="p-5 sm:p-10 lg:p-14">
+            <h2 className="text-balance font-display text-[clamp(1.18rem,4.4vw,1.55rem)] font-medium leading-[1.15] tracking-[-0.035em] sm:text-[1.85rem] lg:text-[3.1rem] lg:leading-[1.1]">{data.title}</h2>
             <p className="mt-4 max-w-[32rem] text-pretty text-[1.05rem] leading-[1.6] text-[var(--color-white-80)]">{data.text}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link href={data.primaryButton.url} className={lightButtonClass}>

@@ -21,7 +21,7 @@ export const toneClass = {
 export type Tone = keyof typeof toneClass;
 
 /** Section titles */
-export const titleClass = "text-balance font-display text-[1.8rem] font-medium leading-[1.12] tracking-[-0.03em] text-[var(--color-ink)] sm:text-[2.2rem] lg:text-[2.75rem]";
+export const titleClass = "text-balance font-display text-[clamp(1.22rem,4.6vw,1.5rem)] font-medium leading-[1.15] tracking-[-0.03em] text-[var(--color-ink)] sm:text-[1.85rem] lg:text-[2.75rem] lg:leading-[1.12]";
 
 /** Titles of cards and small blocks */
 export const cardTitle = "font-display text-[1.2rem] font-medium leading-[1.25] tracking-[-0.015em] text-[var(--color-ink)] lg:text-[1.3rem]";

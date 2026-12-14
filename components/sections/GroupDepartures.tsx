@@ -39,9 +39,13 @@ export const GroupDepartures = ({ data, packages = [], tone = "main" }: Props) =
               <li key={item.id} className={`border-b border-[var(--color-border)] py-4 ${columns}`}>
                 <p className="text-[0.95rem] font-semibold text-[var(--color-brand)]">{item.date}</p>
                 <h3 className={`${cardTitle} mt-0.5 lg:mt-0`}>
-                  <Link href={trip.url} className="transition-colors hover:text-[var(--color-brand)]">
-                    {trip.title}
-                  </Link>
+                  {trip.url ? (
+                    <Link href={trip.url} className="transition-colors hover:text-[var(--color-brand)]">
+                      {trip.title}
+                    </Link>
+                  ) : (
+                    trip.title
+                  )}
                 </h3>
                 <p className="mt-1.5 inline text-[0.98rem] after:content-[','] lg:mt-0 lg:block lg:after:content-none">{fill(data.daysText, { count: trip.days })}</p>{" "}
                 <p className="inline text-[0.98rem] lg:block">

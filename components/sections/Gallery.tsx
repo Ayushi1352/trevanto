@@ -4,9 +4,10 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import type { GalleryData, GalleryItem } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { Pagination } from "@/components/ui/Pagination";
+import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
 import { Tabs } from "@/components/ui/Tabs";
-import { container, sectionSpace, toneClass, zoomImage, type Tone } from "@/components/ui/classes";
+import { container, scrollMargin, sectionSpace, toneClass, zoomImage, type Tone } from "@/components/ui/classes";
 import { fill } from "@/components/ui/text";
 
 type Props = {
@@ -17,6 +18,9 @@ type Props = {
   hideTabs?: boolean;
   tone?: Tone;
 };
+
+/** 3 rows of 3 photos on desktop (matches the 9-item asymmetric span cycle) before pagination */
+const PER_PAGE = 9;
 
 const viewerButton = "grid size-12 shrink-0 place-items-center border border-[var(--color-white-25)] text-[var(--color-white)] transition-colors hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]";
 
@@ -29,11 +33,17 @@ const spans = ["lg:col-span-5", "lg:col-span-3", "lg:col-span-4", "lg:col-span-4
  */
 export const Gallery = ({ data, items, limit, hideTabs, tone = "main" }: Props) => {
   const [category, setCategory] = useState("all");
+  const [page, setPage] = useState(1);
   const [open, setOpen] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
+  const sectionRef = useRef<HTMLElement>(null);
   const source = items ?? data?.items ?? [];
   const filtered = hideTabs || category === "all" ? source : source.filter((item) => item.category === category);
-  const shown = filtered.slice(0, limit);
+  const perPage = limit ?? PER_PAGE;
+  const totalPages = limit ? 1 : Math.max(1, Math.ceil(filtered.length / perPage));
+  const currentPage = Math.min(page, totalPages);
+  const start = (currentPage - 1) * perPage;
+  const shown = filtered.slice(start, start + perPage);
   const total = shown.length;
 
   useEffect(() => {
@@ -47,11 +57,23 @@ export const Gallery = ({ data, items, limit, hideTabs, tone = "main" }: Props) 
   const move = (by: number) => setOpen((index) => (index === null ? null : (index + by + total) % total));
   const showTabs = !hideTabs && data.filterLabel && data.allLabel && data.filters && data.filters.length > 0;
 
+  const onSelectCategory = (nextCategory: string) => {
+    setCategory(nextCategory);
+    setPage(1);
+    setOpen(null);
+  };
+
+  const goToPage = (nextPage: number) => {
+    setPage(nextPage);
+    setOpen(null);
+    sectionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   return (
-    <section className={`${toneClass[tone]} ${sectionSpace}`}>
+    <section ref={sectionRef} className={`${toneClass[tone]} ${sectionSpace} ${scrollMargin}`}>
       <div className={container}>
         <SectionHeading data={data} />
-        {showTabs && <Tabs label={data.filterLabel!} options={[{ id: "all", label: data.allLabel! }, ...data.filters!]} selected={category} onSelect={setCategory} />}
+        {showTabs && <Tabs label={data.filterLabel!} options={[{ id: "all", label: data.allLabel! }, ...data.filters!]} selected={category} onSelect={onSelectCategory} />}
         <ul className="grid grid-cols-1 gap-x-4 gap-y-6 sm:grid-cols-2 lg:grid-cols-12 lg:gap-x-5">
           {shown.map((item, index) => (
             <li key={item.id} className={category === "all" ? spans[index % spans.length] : "lg:col-span-4"}>
@@ -64,6 +86,8 @@ export const Gallery = ({ data, items, limit, hideTabs, tone = "main" }: Props) 
             </li>
           ))}
         </ul>
+        <Pagination label="Gallery pagination" currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
+        <SectionMobileLink data={data} />
       </div>
 
       <dialog

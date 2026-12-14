@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { BlogItem, BlogsData } from "@/types/templates.types";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
 import { bodyText, cardTitle, container, sectionSpace, smallText, toneClass, zoomImage, type Tone } from "@/components/ui/classes";
 
 type Props = {
@@ -57,6 +57,7 @@ export const Blogs = ({ data, items = [], tone = "main", start = 0 }: Props) => 
             ))}
           </ul>
         </div>
+        <SectionMobileLink data={data} />
       </div>
     </section>
   );

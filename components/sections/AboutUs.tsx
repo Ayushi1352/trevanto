@@ -10,17 +10,17 @@ type Props = {
   showButton?: boolean;
 };
 
-/** Who we are: the office photo on the left; on the right the statement in two tones, two paragraphs and three figures in a row */
+/**
+ * Who we are: on desktop, the office photo on the left and the statement, paragraphs, figures and button on the right.
+ * On phones and tablets, the photo sits between the paragraphs and the figures.
+ */
 export const AboutUs = ({ data, tone = "main", showButton = true }: Props) => {
   if (!data) return null;
 
   return (
     <section className={`${toneClass[tone]} ${sectionSpace}`}>
-      <div className={`${container} grid gap-8 lg:grid-cols-[1fr_1.15fr] lg:gap-16`}>
-        <div data-reveal className="relative h-60 overflow-hidden sm:h-80 lg:h-auto">
-          <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 42vw, 92vw" className="object-cover" />
-        </div>
-        <div data-reveal>
+      <div className={`${container} grid gap-7 lg:grid-cols-[1fr_1.15fr] lg:gap-x-16 lg:gap-y-7`}>
+        <div data-reveal className="lg:col-start-2 lg:row-start-1">
           <h2 className={titleClass}>
             {data.title} <span className="text-[var(--color-text-muted)]">{data.titleHighlight}</span>
           </h2>
@@ -31,7 +31,14 @@ export const AboutUs = ({ data, tone = "main", showButton = true }: Props) => {
               </p>
             ))}
           </div>
-          <dl className="mt-6 grid grid-cols-3 gap-4 border-t border-[var(--color-border-strong)] pt-5 lg:mt-7">
+        </div>
+
+        <div data-reveal className="relative h-60 overflow-hidden sm:h-80 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:h-auto">
+          <Image src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 42vw, 92vw" className="object-cover" />
+        </div>
+
+        <div data-reveal className="lg:col-start-2 lg:row-start-2 lg:self-start">
+          <dl className="grid grid-cols-3 gap-4 border-t border-[var(--color-border-strong)] pt-5">
             {data.figures.map((figure) => (
               <div key={figure.id} className="flex flex-col-reverse justify-end">
                 <dt className="mt-1 text-[0.9rem] leading-[1.35] text-[var(--color-text-soft)]">{figure.label}</dt>

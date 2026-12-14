@@ -1,10 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import type { FaqData, FaqGroup } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
-import { bodyText, buttonClass, container, sectionSpace, titleClass, toneClass, type Tone } from "@/components/ui/classes";
+import { bodyText, container, sectionSpace, titleClass, toneClass, type Tone } from "@/components/ui/classes";
 
 type Props = {
   data?: FaqData;
@@ -78,13 +77,6 @@ export const Faq = ({ data, groups = [], tone = "main" }: Props) => {
                 </div>
               </details>
             ))}
-          </div>
-
-          <div data-reveal className="mt-8 flex justify-center">
-            <Link href={data.buttonUrl} className={buttonClass}>
-              {data.buttonText}
-              <Icon name="PiArrowRightBold" className="size-4" />
-            </Link>
           </div>
         </div>
       </div>

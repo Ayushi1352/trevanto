@@ -4,7 +4,6 @@ import type { TrevantoTemplateData } from "@/types/templates.types";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { Process } from "@/components/sections/Process";
 import { Included } from "@/components/sections/Included";
-import { Faq } from "@/components/sections/Faq";
 import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = { ...(rawData as TrevantoTemplateData).common.howItWorksBreadcrumb?.seo };
@@ -20,8 +19,7 @@ export default function HowItWorksPage() {
       <Breadcrumb data={commonData.howItWorksBreadcrumb} globalUI={commonData.globalUI} />
       <Process data={sectionData.Process?.variants?.TravelProcess1} />
       <Included data={sectionData.Included?.variants?.TravelIncluded1} tone="tint" />
-      <Faq data={sectionData.Faq?.variants?.TravelFaq1} groups={sectionData.Faq?.variants?.TravelFaq1?.groups} />
-      <Cta data={sectionData.Cta?.variants?.TravelCta1} tone="tint" />
+      <Cta data={sectionData.Cta?.variants?.TravelCta1} />
     </main>
   );
 }

@@ -7,7 +7,7 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = { ...(rawData as TrevantoTemplateData).common.blogBreadcrumb?.seo };
 
-export default function TravelGuidesPage() {
+export default function BlogPage() {
   const templateData: TrevantoTemplateData = rawData;
   const sectionData = templateData?.categories?.TravelTourism?.sections;
   const commonData = templateData?.common;

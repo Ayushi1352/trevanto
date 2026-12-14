@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import type { DestinationsData } from "@/types/templates.types";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
 import { container, sectionSpace, smallText, toneClass, type Tone } from "@/components/ui/classes";
 import { formatNumber } from "@/components/ui/text";
 
@@ -82,6 +82,7 @@ export const DestinationIndex = ({ data, tone = "main" }: Props) => {
             </dl>
           </div>
         </div>
+        <SectionMobileLink data={data} />
       </div>
     </section>
   );

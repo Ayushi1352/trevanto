@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { CompanyData, FooterData } from "@/types/templates.types";
-import { Newsletter } from "@/components/sections/Newsletter";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { container } from "@/components/ui/classes";
@@ -12,20 +11,19 @@ type Props = {
 };
 
 const groupTitle = "font-display text-[1.1rem] font-medium tracking-[-0.015em] text-[var(--color-ink)]";
-const linkClass = "text-[0.98rem] text-[var(--color-text-soft)] underline-offset-4 transition-colors hover:text-[var(--color-brand)] hover:underline";
+const linkClass = "whitespace-nowrap text-[0.98rem] text-[var(--color-text-soft)] underline-offset-4 transition-colors hover:text-[var(--color-brand)] hover:underline";
 
 /**
- * Light grey, on every page: the email sign-up, then the logo with a line of text, three lists of pages and the contact
- * lines. A dark burgundy strip at the very end holds the copyright and the policy links.
+ * Light grey, on every page: the logo with a line of text, three lists of pages and the contact lines. A dark burgundy
+ * strip at the very end holds the copyright and the policy links.
  */
 export const Footer = ({ data, company }: Props) => {
   const contacts = company.contactItems.filter((item) => data.contactIds.includes(item.id));
 
   return (
     <footer className="border-t border-[var(--color-border-strong)] bg-[var(--color-bg-tint)]">
-      <div className={`${container} pb-10 pt-10 lg:pb-12 lg:pt-12`}>
-        <Newsletter data={data.newsletter} />
-        <div className="grid grid-cols-2 gap-x-6 gap-y-9 pt-9 sm:grid-cols-3 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1.35fr] lg:gap-x-12">
+      <div className={`${container} py-10 lg:py-12`}>
+        <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-3 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1.35fr] lg:gap-x-12">
           <div className="col-span-2 sm:col-span-3 lg:col-span-1">
             <Link href="/" aria-label={company.logoAlt} className="inline-block">
               <Logo company={company} className="h-10" />
@@ -42,8 +40,8 @@ export const Footer = ({ data, company }: Props) => {
             </ul>
           </div>
 
-          {data.linkGroups.map((group) => (
-            <div key={group.id} className="min-w-0">
+          {data.linkGroups.map((group, index) => (
+            <div key={group.id} className={`min-w-0 ${index === data.linkGroups.length - 1 && data.linkGroups.length % 2 === 1 ? "max-sm:col-span-2" : ""}`}>
               <p className={groupTitle}>{group.title}</p>
               <ul className="mt-3 space-y-2">
                 {group.links.map((link) => (

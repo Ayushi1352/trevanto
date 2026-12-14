@@ -10,8 +10,8 @@ type Props = {
 };
 
 /**
- * The top of every inner page. On the left, on dark burgundy, the path, the page title and one line about the page; on the
- * right the page's own photo runs to the edge of the screen. On phones and tablets the photo sits under the words.
+ * The top of every inner page. On the left, on dark burgundy, the path and the page title; on the right the page's own
+ * photo runs to the edge of the screen. On phones and tablets the photo sits under the words.
  */
 export const Breadcrumb = ({ data, globalUI }: Props) => {
   if (!data) return null;
@@ -36,10 +36,7 @@ export const Breadcrumb = ({ data, globalUI }: Props) => {
               ))}
             </ol>
           </nav>
-          <div>
-            <h1 className="text-balance break-words font-display text-[2.2rem] font-medium leading-[1.05] tracking-[-0.035em] sm:text-[3rem] lg:text-[3.6rem]">{data.title}</h1>
-            <p className="mt-4 max-w-[32rem] text-pretty text-[1.05rem] leading-[1.6] text-[var(--color-white-80)]">{data.text}</p>
-          </div>
+          <h1 className="text-balance break-words font-display text-[clamp(1.6rem,6.5vw,2.1rem)] font-medium leading-[1.08] tracking-[-0.035em] sm:text-[2.6rem] lg:text-[3.6rem] lg:leading-[1.05]">{data.title}</h1>
         </div>
       </div>
       <div className="relative h-48 overflow-hidden sm:h-64 lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-[46%]">

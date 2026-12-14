@@ -7,7 +7,7 @@ import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { BlogDetail } from "@/components/sections/BlogDetail";
 import { Blogs } from "@/components/sections/Blogs";
 
-// One common detail page for every guide: every card links to the same page, the only slug.
+// One common detail page for every blog post: every card links to the same page, the only slug.
 export const metadata: Metadata = { ...(rawData as TrevantoTemplateData).common.blogDetailBreadcrumb?.seo };
 
 /** The slugs of the cards' links in templates.json; any other slug is a 404 */
@@ -17,7 +17,7 @@ export function generateStaticParams() {
   return slugs.map((slug) => ({ slug }));
 }
 
-export default async function GuideDetailsPage({ params }: PageProps<"/travel-guides/[slug]">) {
+export default async function BlogDetailsPage({ params }: PageProps<"/blog/[slug]">) {
   const { slug } = await params;
   if (!slugs.includes(slug)) notFound();
 
