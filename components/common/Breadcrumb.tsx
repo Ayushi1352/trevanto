@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { BreadcrumbData, GlobalUIData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
-import { container } from "@/components/ui/classes";
+import { container, sectionSpace } from "@/components/ui/classes";
 
 type Props = {
   data?: BreadcrumbData;
@@ -19,7 +19,7 @@ export const Breadcrumb = ({ data, globalUI }: Props) => {
   return (
     <section className="relative bg-[var(--color-brand-dark)] text-[var(--color-white)]">
       <div className={container}>
-        <div className="flex flex-col justify-between gap-8 py-8 sm:py-10 lg:min-h-[21rem] lg:w-[50%] lg:py-12">
+        <div className={`flex flex-col justify-between gap-8 ${sectionSpace} lg:min-h-[21rem] lg:w-[50%]`}>
           <nav aria-label={globalUI.breadcrumbLabel}>
             <ol className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.92rem]">
               {data.paths.map((path, index) => (

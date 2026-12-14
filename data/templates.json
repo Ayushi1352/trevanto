@@ -73,7 +73,6 @@
     },
     "aboutBreadcrumb": {
       "title": "About Us",
-      "text": "A New York travel company whose planners have lived in the places they sell.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -94,7 +93,6 @@
     },
     "destinationsBreadcrumb": {
       "title": "Destinations",
-      "text": "Twelve countries we know well enough to argue about.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -115,7 +113,6 @@
     },
     "destinationDetailBreadcrumb": {
       "title": "Destination Details",
-      "text": "Canals, hill towns, long lunches and trains that mostly run on time.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -141,7 +138,6 @@
     },
     "packagesBreadcrumb": {
       "title": "Packages",
-      "text": "Complete trips with stays, transfers and guides already arranged.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -162,7 +158,6 @@
     },
     "servicesBreadcrumb": {
       "title": "Services",
-      "text": "Book the whole trip with us, or only the awkward part.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -183,7 +178,6 @@
     },
     "serviceDetailBreadcrumb": {
       "title": "Service Details",
-      "text": "A trip drawn up from nothing, around your dates and your budget.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -209,7 +203,6 @@
     },
     "careersBreadcrumb": {
       "title": "Careers",
-      "text": "Plan journeys for a living. We are a small team, and every role here is close to the traveller.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -230,7 +223,6 @@
     },
     "howItWorksBreadcrumb": {
       "title": "How It Works",
-      "text": "Four steps between an idea and an airport.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -251,7 +243,6 @@
     },
     "galleryBreadcrumb": {
       "title": "Gallery",
-      "text": "Places from our routes and a few we are still thinking about.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -272,7 +263,6 @@
     },
     "teamBreadcrumb": {
       "title": "Our Planners",
-      "text": "Eight people. You will speak to one of them, not a call centre.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -293,7 +283,6 @@
     },
     "reviewsBreadcrumb": {
       "title": "Reviews",
-      "text": "What people told us after they unpacked.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -314,7 +303,6 @@
     },
     "blogBreadcrumb": {
       "title": "Blog",
-      "text": "Practical notes from planners who still pack their own bags.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -335,7 +323,6 @@
     },
     "blogDetailBreadcrumb": {
       "title": "Blog Details",
-      "text": "Where to start, how long to stay and what to book early.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -361,7 +348,6 @@
     },
     "faqBreadcrumb": {
       "title": "FAQ",
-      "text": "Booking, paying, changing your mind and travelling.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -382,7 +368,6 @@
     },
     "contactBreadcrumb": {
       "title": "Contact Us",
-      "text": "Call, write or come in. The coffee is better than it needs to be.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -403,7 +388,6 @@
     },
     "bookBreadcrumb": {
       "title": "Book a Trip",
-      "text": "Pick a trip, a date and who is coming. Nothing to pay until a planner confirms.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -424,7 +408,6 @@
     },
     "privacyBreadcrumb": {
       "title": "Privacy Policy",
-      "text": "What we keep, why we keep it and how to have it removed.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -445,7 +428,6 @@
     },
     "termsBreadcrumb": {
       "title": "Terms and Conditions",
-      "text": "The agreement between you and us, in plain words.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -466,7 +448,6 @@
     },
     "cancellationBreadcrumb": {
       "title": "Cancellation Policy",
-      "text": "What happens, and what it costs, if plans change.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -487,7 +468,6 @@
     },
     "sitemapBreadcrumb": {
       "title": "Sitemap",
-      "text": "Every page on this website.",
       "image": "/images/banners/destinations.webp",
       "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
       "seo": {
@@ -1892,7 +1872,6 @@
               "imageAlt": "An old wooden shopfront in Tokyo",
               "author": {
                 "name": "Daniel Reyes",
-                "role": "Planner for Japan, Thailand and Indonesia",
                 "image": "/images/team/member-8.webp",
                 "imageAlt": "Portrait of Daniel Reyes"
               },
@@ -2119,8 +2098,6 @@
               "title": "From first call",
               "titleHighlight": "to flight home",
               "text": "Most trips take two to three weeks to settle. We can be quicker when we have to be.",
-              "image": "/images/about/map-and-camera.webp",
-              "imageAlt": "A map, a notebook and a camera on a table",
               "items": [
                 {
                   "id": "talk",

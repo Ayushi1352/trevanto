@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { HeroData } from "@/types/templates.types";
-import { container } from "@/components/ui/classes";
+import { container, sectionSpace } from "@/components/ui/classes";
 
 type Props = {
   data?: HeroData;
@@ -15,7 +15,7 @@ export const HeroSection = ({ data }: Props) => {
   const [main] = data.photos;
 
   return (
-    <section className="bg-[var(--color-bg-main)] pb-[var(--section-gap)] pt-8 sm:pt-10">
+    <section className={`bg-[var(--color-bg-main)] ${sectionSpace}`}>
       <div className={container}>
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
           <h1 className="text-balance font-display text-[clamp(1.6rem,6.5vw,2.2rem)] font-medium leading-[1.06] tracking-[-0.045em] text-[var(--color-ink)] sm:text-[2.9rem] lg:w-[54rem] lg:text-[4.9rem] lg:leading-[1]">{data.title}</h1>

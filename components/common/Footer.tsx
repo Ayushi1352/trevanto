@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { CompanyData, FooterData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
-import { container } from "@/components/ui/classes";
+import { container, sectionSpace } from "@/components/ui/classes";
 import { external } from "@/components/ui/links";
 
 type Props = {
@@ -22,7 +22,7 @@ export const Footer = ({ data, company }: Props) => {
 
   return (
     <footer className="border-t border-[var(--color-border-strong)] bg-[var(--color-bg-tint)]">
-      <div className={`${container} py-10 lg:py-12`}>
+      <div className={`${container} ${sectionSpace}`}>
         <div className="grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-3 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1.35fr] lg:gap-x-12">
           <div className="col-span-2 sm:col-span-3 lg:col-span-1">
             <Link href="/" aria-label={company.logoAlt} className="inline-block">
