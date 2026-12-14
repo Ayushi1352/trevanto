@@ -16,7 +16,7 @@ export default function DestinationsPage() {
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.destinationsBreadcrumb} globalUI={commonData.globalUI} />
-      <Destinations data={sectionData.Destinations?.variants?.TravelDestinations2} items={sectionData.Destinations?.variants?.TravelDestinations1?.items} />
+      <Destinations data={sectionData.Destinations?.variants?.TravelDestinations2} items={sectionData.Destinations?.variants?.TravelDestinations1?.items} pagination={commonData.globalUI.pagination} />
       <Cta data={sectionData.Cta?.variants?.TravelCta1} tone="tint" />
     </main>
   );

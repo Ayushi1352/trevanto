@@ -118,20 +118,8 @@ export interface LinkGroup {
   links: LinkItem[];
 }
 
-export interface NewsletterData {
-  title: string;
-  text: string;
-  label: string;
-  placeholder: string;
-  button: string;
-  sendingText: string;
-  success: SuccessData;
-  closeLabel: string;
-}
-
 export interface FooterData {
   description: string;
-  newsletter: NewsletterData;
   socialLabel: string;
   socialLinks: SocialLink[];
   linkGroups: LinkGroup[];
@@ -157,9 +145,18 @@ export interface BreadcrumbData {
   paths: BreadcrumbPath[];
 }
 
+export interface PaginationLabels {
+  previousText: string;
+  nextText: string;
+  previousLabel: string;
+  nextLabel: string;
+  pageLabel: string;
+}
+
 export interface GlobalUIData {
   breadcrumbLabel: string;
   breadcrumbSeparatorIcon: string;
+  pagination: PaginationLabels;
 }
 
 /* ---------- sections ---------- */
@@ -203,8 +200,6 @@ export interface DestinationItem {
   season: string;
   image: string;
   imageAlt: string;
-  /** "best", "good" or "quiet" for each month, January first */
-  months: string[];
   url: string;
 }
 
@@ -222,6 +217,7 @@ export interface DestinationsData extends HeadingData {
   filterLabel?: string;
   allLabel?: string;
   filters?: OptionItem[];
+  paginationLabel?: string;
   destinationIds?: string[];
   items?: DestinationItem[];
 }
@@ -234,10 +230,6 @@ export interface DestinationDetailData extends HeadingData {
 
 export interface DestinationHighlightsData extends HeadingData {
   items: (TextItem & { tag: string; image: string; imageAlt: string })[];
-}
-
-export interface RegionsData extends HeadingData {
-  items: (TextItem & { image: string; imageAlt: string })[];
 }
 
 export interface PackageItem {
@@ -271,136 +263,8 @@ export interface PackagesData extends HeadingData {
   filterLabel?: string;
   allLabel?: string;
   filters?: OptionItem[];
+  paginationLabel?: string;
   items?: PackageItem[];
-}
-
-export interface TripTypeItem extends TextItem {
-  length: string;
-  image: string;
-  imageAlt: string;
-  url: string;
-}
-
-export interface TripTypesData extends HeadingData {
-  buttonText?: string;
-  buttonUrl?: string;
-  items?: TripTypeItem[];
-}
-
-export interface TripTypeDetailData extends HeadingData {
-  paragraphs: string[];
-  image: string;
-  imageAlt: string;
-  packTitle: string;
-  pack: string[];
-}
-
-export interface GradesData extends HeadingData {
-  columns: { grade: string; distance: string; climb: string; suits: string };
-  items: { id: string; grade: string; distance: string; climb: string; suits: string }[];
-}
-
-export interface MonthItem {
-  id: string;
-  name: string;
-  short: string;
-}
-
-export interface BestTimeData extends HeadingData {
-  buttonText: string;
-  buttonUrl: string;
-  monthsLabel: string;
-  defaultMonth: string;
-  months: (MonthItem & {
-    title: string;
-    places: { destinationId: string; temperature: string; note: string }[];
-  })[];
-}
-
-export interface SeasonChartData extends HeadingData {
-  countryLabel: string;
-  legend: OptionItem[];
-  months: MonthItem[];
-}
-
-export interface JourneyData extends HeadingData {
-  image: string;
-  imageAlt: string;
-  buttonText: string;
-  buttonUrl: string;
-  stops: (TextItem & { days: string })[];
-}
-
-export interface CruiseItem extends TextItem {
-  image: string;
-  imageAlt: string;
-  length: string;
-  from: string;
-  size: string;
-  season: string;
-  price: number;
-  url: string;
-}
-
-export interface CruisesData extends HeadingData {
-  labels: {
-    length: string;
-    from: string;
-    size: string;
-    season: string;
-    price: string;
-    currency: string;
-    perPerson: string;
-    button: string;
-  };
-  items: CruiseItem[];
-}
-
-export interface RailItem extends TextItem {
-  image: string;
-  imageAlt: string;
-  route: string[];
-  length: string;
-  season: string;
-  price: number;
-  url: string;
-}
-
-export interface RailJourneysData extends HeadingData {
-  labels: {
-    length: string;
-    season: string;
-    price: string;
-    currency: string;
-    perPerson: string;
-    button: string;
-  };
-  items: RailItem[];
-}
-
-export interface GroupDeparturesData extends HeadingData {
-  columns: { date: string; trip: string; days: string; leader: string; price: string; places: string };
-  daysText: string;
-  currency: string;
-  placesText: string;
-  fullText: string;
-  buttonText: string;
-  waitText: string;
-  buttonUrl: string;
-  items: { id: string; date: string; packageId: string; leader: string; places: number }[];
-}
-
-export interface OffersData extends HeadingData {
-  labels: { days: string; save: string; ends: string; currency: string; perPerson: string; button: string };
-  items: (TextItem & {
-    image: string;
-    imageAlt: string;
-    days: number;
-    was: number;
-    now: number;
-    ends: string;
-    url: string;
-  })[];
 }
 
 export interface TeamData extends HeadingData {
@@ -496,15 +360,6 @@ export interface ContactRoutesData extends HeadingData {
   items: (TextItem & { reply: string; linkText: string; url: string })[];
 }
 
-export interface VisaHelpData extends HeadingData {
-  searchLabel: string;
-  searchPlaceholder: string;
-  emptyText: string;
-  columns: { country: string; entry: string; passport: string; apply: string };
-  items: { id: string; country: string; entry: string; passport: string; apply: string }[];
-  note: string;
-}
-
 export interface OpenRolesData extends HeadingData {
   columns: { role: string; team: string; location: string; type: string };
   buttonText: string;
@@ -526,6 +381,7 @@ export interface GalleryData extends HeadingData {
   filterLabel?: string;
   allLabel?: string;
   filters?: OptionItem[];
+  paginationLabel?: string;
   viewer: {
     label: string;
     openLabel: string;
@@ -587,26 +443,6 @@ export interface BookingData extends HeadingData {
   side: { title: string; items: TextItem[]; helpTitle: string; helpText: string; helpUrl: string };
 }
 
-export interface GiftCardsData extends HeadingData {
-  amountLabel: string;
-  currency: string;
-  amounts: number[];
-  defaultAmount: number;
-  card: { label: string; toLabel: string; fallbackName: string; note: string };
-  fields: {
-    name: FormField;
-    email: FormField;
-    recipient: FormField;
-    recipientEmail: FormField;
-    date: FormField;
-    message: FormField;
-  };
-  buttonText: string;
-  sendingText: string;
-  closeLabel: string;
-  success: SuccessData;
-}
-
 export interface LegalContentData {
   updatedText: string;
   contentsTitle: string;
@@ -637,17 +473,9 @@ export interface CommonData {
   destinationsBreadcrumb: BreadcrumbData;
   destinationDetailBreadcrumb: BreadcrumbData;
   packagesBreadcrumb: BreadcrumbData;
-  tripTypesBreadcrumb: BreadcrumbData;
-  tripTypeDetailBreadcrumb: BreadcrumbData;
-  cruisesBreadcrumb: BreadcrumbData;
-  railBreadcrumb: BreadcrumbData;
-  departuresBreadcrumb: BreadcrumbData;
-  offersBreadcrumb: BreadcrumbData;
   servicesBreadcrumb: BreadcrumbData;
   serviceDetailBreadcrumb: BreadcrumbData;
-  visaBreadcrumb: BreadcrumbData;
   careersBreadcrumb: BreadcrumbData;
-  whenToGoBreadcrumb: BreadcrumbData;
   howItWorksBreadcrumb: BreadcrumbData;
   galleryBreadcrumb: BreadcrumbData;
   teamBreadcrumb: BreadcrumbData;
@@ -657,7 +485,6 @@ export interface CommonData {
   faqBreadcrumb: BreadcrumbData;
   contactBreadcrumb: BreadcrumbData;
   bookBreadcrumb: BreadcrumbData;
-  giftBreadcrumb: BreadcrumbData;
   privacyBreadcrumb: BreadcrumbData;
   termsBreadcrumb: BreadcrumbData;
   cancellationBreadcrumb: BreadcrumbData;
@@ -678,26 +505,12 @@ export interface SectionsData {
   DestinationDetail?: { variants: { TravelDestinationDetail1: DestinationDetailData } };
   DestinationHighlights?: { variants: { TravelDestinationHighlights1: DestinationHighlightsData } };
   DestinationTips?: { variants: { TravelDestinationTips1: TextListData } };
-  Regions?: { variants: { TravelRegions1: RegionsData } };
   Packages?: {
     variants: {
       TravelPackages1: PackagesData;
       TravelPackages2: PackagesData;
-      TravelPackages4: PackagesData;
-      TravelPackages5: PackagesData;
     };
   };
-  TripTypes?: { variants: { TravelTripTypes1: TripTypesData; TravelTripTypes2: TripTypesData } };
-  TripTypeDetail?: { variants: { TravelTripTypeDetail1: TripTypeDetailData } };
-  Grades?: { variants: { TravelGrades1: GradesData } };
-  BestTime?: { variants: { TravelBestTime1: BestTimeData } };
-  SeasonChart?: { variants: { TravelSeasonChart1: SeasonChartData } };
-  Journey?: { variants: { TravelJourney1: JourneyData } };
-  Cruises?: { variants: { TravelCruises1: CruisesData } };
-  CabinGuide?: { variants: { TravelCabinGuide1: TextListData } };
-  RailJourneys?: { variants: { TravelRailJourneys1: RailJourneysData } };
-  GroupDepartures?: { variants: { TravelGroupDepartures1: GroupDeparturesData } };
-  Offers?: { variants: { TravelOffers1: OffersData } };
   Testimonials?: { variants: { TravelTestimonials1: TestimonialsData } };
   Reviews?: { variants: { TravelReviews1: ReviewsData } };
   Blogs?: { variants: { TravelBlogs1: BlogsData; TravelBlogs2: BlogsData } };
@@ -706,16 +519,13 @@ export interface SectionsData {
   Services?: { variants: { TravelServices1: ServicesData; TravelServices2: ServicesData; TravelServices3?: ServicesData } };
   ServiceOverview?: { variants: { TravelServiceOverview1: ServiceOverviewData } };
   ServiceFigures?: { variants: { TravelServiceFigures1: ServiceFiguresData } };
-  VisaHelp?: { variants: { TravelVisaHelp1: VisaHelpData } };
-  Process?: { variants: { TravelProcess1: ProcessData; TravelProcess2: ProcessData; TravelProcess3?: ProcessData } };
+  Process?: { variants: { TravelProcess1: ProcessData; TravelProcess3?: ProcessData } };
   Gallery?: { variants: { TravelGallery1: GalleryData; TravelGallery2?: GalleryData } };
   Faq?: { variants: { TravelFaq1: FaqData; TravelFaq2: FaqData } };
   Cta?: { variants: { TravelCta1: CtaData; TravelCta2?: CtaData } };
   Contact?: { variants: { TravelContact1: ContactData } };
   ContactRoutes?: { variants: { TravelContactRoutes1: ContactRoutesData } };
   Booking?: { variants: { TravelBooking1: BookingData } };
-  GiftCards?: { variants: { TravelGiftCards1: GiftCardsData } };
-  GiftTerms?: { variants: { TravelGiftTerms1: TextListData } };
   LegalContent?: { variants: { TravelLegal1: LegalContentData; TravelLegal2: LegalContentData; TravelLegal3: LegalContentData } };
   Sitemap?: { variants: { TravelSitemap1: SitemapData } };
   NotFound?: { variants: { TravelNotFound1: NotFoundData } };

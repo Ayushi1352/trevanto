@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import type { GalleryData, GalleryItem } from "@/types/templates.types";
+import type { GalleryData, GalleryItem, PaginationLabels } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { Pagination } from "@/components/ui/Pagination";
 import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
@@ -13,6 +13,7 @@ import { fill } from "@/components/ui/text";
 type Props = {
   data?: GalleryData;
   items?: GalleryItem[];
+  pagination?: PaginationLabels;
   /** how many photos to show (the home page shows the first six) */
   limit?: number;
   hideTabs?: boolean;
@@ -31,7 +32,7 @@ const spans = ["lg:col-span-5", "lg:col-span-3", "lg:col-span-4", "lg:col-span-4
  * Photos three in a row in changing widths (two on tablets, one on phones), all of one height, with the name of the place under each. Any photo opens in a
  * viewer over the page with previous and next (also the arrow keys); Escape closes it.
  */
-export const Gallery = ({ data, items, limit, hideTabs, tone = "main" }: Props) => {
+export const Gallery = ({ data, items, pagination, limit, hideTabs, tone = "main" }: Props) => {
   const [category, setCategory] = useState("all");
   const [page, setPage] = useState(1);
   const [open, setOpen] = useState<number | null>(null);
@@ -86,7 +87,7 @@ export const Gallery = ({ data, items, limit, hideTabs, tone = "main" }: Props) 
             </li>
           ))}
         </ul>
-        <Pagination label="Gallery pagination" currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
+        <Pagination label={data.paginationLabel} labels={pagination} currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
         <SectionMobileLink data={data} />
       </div>
 

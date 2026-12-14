@@ -18,8 +18,8 @@ export default function PackagesPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.packagesBreadcrumb} globalUI={commonData.globalUI} />
       {/* the address can hold a search from the home page; until it is read, every tour is shown */}
-      <Suspense fallback={<Packages data={sectionData.Packages?.variants?.TravelPackages2} items={sectionData.Packages?.variants?.TravelPackages1?.items} tone="tint" />}>
-        <PackagesSearch data={sectionData.Packages?.variants?.TravelPackages2} items={sectionData.Packages?.variants?.TravelPackages1?.items} tone="tint" />
+      <Suspense fallback={<Packages data={sectionData.Packages?.variants?.TravelPackages2} items={sectionData.Packages?.variants?.TravelPackages1?.items} pagination={commonData.globalUI.pagination} tone="tint" />}>
+        <PackagesSearch data={sectionData.Packages?.variants?.TravelPackages2} items={sectionData.Packages?.variants?.TravelPackages1?.items} pagination={commonData.globalUI.pagination} tone="tint" />
       </Suspense>
       <Cta data={sectionData.Cta?.variants?.TravelCta1} />
     </main>

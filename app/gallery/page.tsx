@@ -16,7 +16,7 @@ export default function GalleryPage() {
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.galleryBreadcrumb} globalUI={commonData.globalUI} />
-      <Gallery data={sectionData.Gallery?.variants?.TravelGallery1} />
+      <Gallery data={sectionData.Gallery?.variants?.TravelGallery1} pagination={commonData.globalUI.pagination} />
       <Cta data={sectionData.Cta?.variants?.TravelCta1} tone="tint" />
     </main>
   );

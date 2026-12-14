@@ -2,7 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useRef, useState } from "react";
-import type { PackageItem, PackagesData } from "@/types/templates.types";
+import type { PackageItem, PackagesData, PaginationLabels } from "@/types/templates.types";
 import { PackageCard } from "@/components/ui/PackageCard";
 import { Pagination } from "@/components/ui/Pagination";
 import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
@@ -12,6 +12,7 @@ import { container, scrollMargin, sectionSpace, toneClass, type Tone } from "@/c
 type Props = {
   data?: PackagesData;
   items?: PackageItem[];
+  pagination?: PaginationLabels;
   tone?: Tone;
   /** the region chosen first */
   region?: string;
@@ -24,7 +25,7 @@ const PER_PAGE = 6;
  * Tours as tickets, two in a row (one on phones). With packageIds in the data it shows just those; with filters it shows
  * every tour with the region tabs above and pagination after 3 rows.
  */
-export const Packages = ({ data, items = [], tone = "main", region: firstRegion = "all" }: Props) => {
+export const Packages = ({ data, items = [], pagination, tone = "main", region: firstRegion = "all" }: Props) => {
   const [region, setRegion] = useState(firstRegion);
   const [page, setPage] = useState(1);
   const sectionRef = useRef<HTMLElement>(null);
@@ -59,7 +60,7 @@ export const Packages = ({ data, items = [], tone = "main", region: firstRegion 
             </li>
           ))}
         </ul>
-        <Pagination label="Packages pagination" currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
+        <Pagination label={data.paginationLabel} labels={pagination} currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
         <SectionMobileLink data={data} />
       </div>
     </section>

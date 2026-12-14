@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import type { DestinationItem, DestinationsData } from "@/types/templates.types";
+import type { DestinationItem, DestinationsData, PaginationLabels } from "@/types/templates.types";
 import { Pagination } from "@/components/ui/Pagination";
 import { PhotoCard } from "@/components/ui/PhotoCard";
 import { SectionHeading, SectionMobileLink } from "@/components/ui/SectionHeading";
@@ -11,6 +11,7 @@ import { container, scrollMargin, sectionSpace, toneClass, type Tone } from "@/c
 type Props = {
   data?: DestinationsData;
   items?: DestinationItem[];
+  pagination?: PaginationLabels;
   tone?: Tone;
 };
 
@@ -18,7 +19,7 @@ type Props = {
 const PER_PAGE = 8;
 
 /** Every country as a photo with its words underneath, four in a row (two on tablets, one on phones), filtered by region with pagination */
-export const Destinations = ({ data, items = [], tone = "main" }: Props) => {
+export const Destinations = ({ data, items = [], pagination, tone = "main" }: Props) => {
   const [region, setRegion] = useState("all");
   const [page, setPage] = useState(1);
   const sectionRef = useRef<HTMLElement>(null);
@@ -65,7 +66,7 @@ export const Destinations = ({ data, items = [], tone = "main" }: Props) => {
           ))}
         </ul>
 
-        <Pagination label="Destinations pagination" currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
+        <Pagination label={data.paginationLabel} labels={pagination} currentPage={currentPage} totalPages={totalPages} onPageChange={goToPage} />
         <SectionMobileLink data={data} />
       </div>
     </section>
