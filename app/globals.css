@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Arial, sans-serif;
+
+  /* Trevanto theme: white and cool grey pages, near-black plum text and one strong colour, burgundy */
+  --color-ink: #1f1418;
+  /* Burgundy (buttons, links, the action panel), deeper for hover and dark bands, pale for tints, blush for marks on it */
+  --color-brand: #8c1d40;
+  --color-brand-deep: #6a1230;
+  --color-brand-dark: #4b0d23;
+  --color-brand-soft: #f7ebef;
+  --color-blush: #f4b7a4;
+  /* Green for good news (a sent form) */
+  --color-good: #24734f;
+  --color-good-soft: #e6f3ec;
+
+  /* Text */
+  --color-text: #33272c;
+  --color-text-soft: #5f5358;
+  --color-text-muted: #7a6d73;
+  --color-white: #ffffff;
+  /* white on burgundy: softer for paragraphs, faint for lines */
+  --color-white-80: rgba(255, 255, 255, 0.82);
+  --color-white-25: rgba(255, 255, 255, 0.25);
+  --color-white-10: rgba(255, 255, 255, 0.1);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #ffffff;
+  /* a cool light grey: every other band of a page */
+  --color-bg-tint: #f2f3f5;
+  --color-border: #dfdee2;
+  --color-border-strong: #b9b3b8;
+
+  /* Shadows and overlays */
+  --color-shadow: rgba(31, 20, 24, 0.12);
+  --color-overlay: rgba(31, 20, 24, 0.94);
+
+  /* The season chart: best, good and quiet months */
+  --color-season-best: #8c1d40;
+  --color-season-good: #dda4b5;
+  --color-season-quiet: #e6e6ea;
+}

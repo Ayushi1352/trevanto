@@ -1,0 +1,4953 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-figtree)",
+        "display": "var(--font-schibsted)"
+      }
+    },
+    "metadata": {
+      "title": "Trevanto | Escorted Tours, Cruises and Rail Journeys",
+      "description": "Trevanto plans and runs trips to twelve countries: escorted tours, cruises, rail journeys and made-to-order holidays, with one planner from first call to flight home.",
+      "lang": "en",
+      "siteName": "Trevanto Journeys"
+    },
+    "globalUI": {
+      "breadcrumbLabel": "Breadcrumb",
+      "breadcrumbSeparatorIcon": "PiCaretRightBold"
+    },
+    "company": {
+      "logo": "/images/logo/trevanto-logo.png",
+      "logoAlt": "Trevanto Journeys",
+      "logoWidth": 765,
+      "logoHeight": 192,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "PiPhone",
+          "title": "Phone",
+          "footerLabel": "Call our experts",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "PiEnvelopeSimple",
+          "title": "Email",
+          "footerLabel": "Write to us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "address",
+          "icon": "PiMapPin",
+          "title": "Office",
+          "footerLabel": "Visit our office",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        },
+        {
+          "id": "hours",
+          "icon": "PiClock",
+          "title": "Hours",
+          "lines": [
+            "Monday to Friday, 9 am to 6 pm",
+            "Saturday, 10 am to 3 pm"
+          ]
+        }
+      ]
+    },
+    "aboutBreadcrumb": {
+      "title": "About Us",
+      "text": "A New York travel company whose planners have lived in the places they sell.",
+      "image": "/images/banners/about.webp",
+      "imageAlt": "Two travellers photographing hot air balloons over Cappadocia",
+      "seo": {
+        "title": "About Us",
+        "description": "Who runs Trevanto, how we started and what we promise every traveller who books with us."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "about-us",
+          "label": "About Us"
+        }
+      ]
+    },
+    "destinationsBreadcrumb": {
+      "title": "Destinations",
+      "text": "Twelve countries we know well enough to argue about.",
+      "image": "/images/banners/destinations.webp",
+      "imageAlt": "Snowy peaks above a sea of cloud at sunrise",
+      "seo": {
+        "title": "Destinations",
+        "description": "Twelve countries across Europe, Asia, Africa and the Americas, each with a Trevanto planner who knows it first hand."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "destinations",
+          "label": "Destinations"
+        }
+      ]
+    },
+    "destinationDetailBreadcrumb": {
+      "title": "Italy",
+      "text": "Canals, hill towns, long lunches and trains that mostly run on time.",
+      "image": "/images/packages/venice-grand-canal.webp",
+      "imageAlt": "Santa Maria della Salute on the Grand Canal",
+      "seo": {
+        "title": "Italy Travel Guide and Trips",
+        "description": "Regions, seasons, local advice and Trevanto trips for Italy."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "destinations",
+          "label": "Destinations",
+          "url": "/destinations"
+        },
+        {
+          "id": "destination-details",
+          "label": "Italy"
+        }
+      ]
+    },
+    "packagesBreadcrumb": {
+      "title": "Tour Packages",
+      "text": "Complete trips with stays, transfers and guides already arranged.",
+      "image": "/images/banners/packages.webp",
+      "imageAlt": "A wooden jetty leading to a small palm island",
+      "seo": {
+        "title": "Tour Packages",
+        "description": "Ready-planned Trevanto tours with prices per person, trip length and what is included."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "packages",
+          "label": "Tour Packages"
+        }
+      ]
+    },
+    "tripTypesBreadcrumb": {
+      "title": "Trip Types",
+      "text": "Start with the kind of trip you want. The country can come later.",
+      "image": "/images/banners/trip-types.webp",
+      "imageAlt": "Lake Pehoe below the Cuernos del Paine",
+      "seo": {
+        "title": "Trip Types",
+        "description": "Honeymoons, family holidays, trekking, wildlife, food, city breaks and more from Trevanto."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "trip-types",
+          "label": "Trip Types"
+        }
+      ]
+    },
+    "tripTypeDetailBreadcrumb": {
+      "title": "Walking and Trekking",
+      "text": "Real paths, sensible distances and someone else carrying the heavy bag.",
+      "image": "/images/banners/trip-types.webp",
+      "imageAlt": "Lake Pehoe below the Cuernos del Paine",
+      "seo": {
+        "title": "Walking and Trekking Trips",
+        "description": "Guided and self-guided walking holidays graded by distance and climb."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "trip-types",
+          "label": "Trip Types",
+          "url": "/trip-types"
+        },
+        {
+          "id": "trip-type-details",
+          "label": "Walking and Trekking"
+        }
+      ]
+    },
+    "cruisesBreadcrumb": {
+      "title": "Cruises",
+      "text": "From 12-cabin yachts to full-size ships, with the right cabin picked for you.",
+      "image": "/images/banners/cruises.webp",
+      "imageAlt": "A white sailing boat on open blue water",
+      "seo": {
+        "title": "Cruises",
+        "description": "Caribbean, Mediterranean, Adriatic and Ha Long Bay cruises with cabin advice and shore days planned by Trevanto."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "cruises",
+          "label": "Cruises"
+        }
+      ]
+    },
+    "railBreadcrumb": {
+      "title": "Rail Journeys",
+      "text": "See the country between the cities.",
+      "image": "/images/banners/rail.webp",
+      "imageAlt": "A long blue train curving through green hills, seen from an open carriage door",
+      "seo": {
+        "title": "Rail Journeys",
+        "description": "Scenic and steam rail journeys in Scotland, England and New England."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "rail-journeys",
+          "label": "Rail Journeys"
+        }
+      ]
+    },
+    "departuresBreadcrumb": {
+      "title": "Group Departures",
+      "text": "Fixed dates, small groups and a tour leader from the first evening.",
+      "image": "/images/banners/departures.webp",
+      "imageAlt": "A large group of friends watching the sunset on a beach",
+      "seo": {
+        "title": "Group Departures",
+        "description": "Dates, prices and places left on Trevanto small-group tours."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "group-departures",
+          "label": "Group Departures"
+        }
+      ]
+    },
+    "offersBreadcrumb": {
+      "title": "Current Offers",
+      "text": "Real reductions, with an end date on each one.",
+      "image": "/images/banners/offers.webp",
+      "imageAlt": "A curved resort pool beside the ocean",
+      "seo": {
+        "title": "Current Offers",
+        "description": "Short breaks and long-haul trips at reduced prices from Trevanto."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "offers",
+          "label": "Current Offers"
+        }
+      ]
+    },
+    "servicesBreadcrumb": {
+      "title": "Services",
+      "text": "Book the whole trip with us, or only the awkward part.",
+      "image": "/images/banners/services.webp",
+      "imageAlt": "An aircraft parked at the gate at dusk",
+      "seo": {
+        "title": "Services",
+        "description": "Trip planning, flights, stays, visas, self-drive routes, dining, business travel and on-trip support."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "services",
+          "label": "Services"
+        }
+      ]
+    },
+    "serviceDetailBreadcrumb": {
+      "title": "Tailor-Made Planning",
+      "text": "A trip drawn up from nothing, around your dates and your budget.",
+      "image": "/images/services/trip-planning.webp",
+      "imageAlt": "A notebook, camera and old photographs on a map",
+      "seo": {
+        "title": "Tailor-Made Planning",
+        "description": "How Trevanto plans a made-to-order trip, what it costs and what you receive."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "url": "/services"
+        },
+        {
+          "id": "service-details",
+          "label": "Tailor-Made Planning"
+        }
+      ]
+    },
+    "visaBreadcrumb": {
+      "title": "Visa Help",
+      "text": "What a US passport holder usually needs for each country we visit.",
+      "image": "/images/banners/visa.webp",
+      "imageAlt": "A coloured world map pinned to a wall",
+      "seo": {
+        "title": "Visa Help",
+        "description": "Entry rules at a glance for US passport holders, and help with the paperwork."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "visa-help",
+          "label": "Visa Help"
+        }
+      ]
+    },
+    "travelInsuranceBreadcrumb": {
+      "title": "Travel Insurance",
+      "text": "What a good policy covers, when to buy it and what to check before you fly.",
+      "image": "/images/banners/legal.webp",
+      "imageAlt": "Mist over a forest river",
+      "seo": {
+        "title": "Travel Insurance",
+        "description": "What travel insurance covers, when to buy a policy and how Trevanto helps if a trip changes."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "travel-insurance",
+          "label": "Travel Insurance"
+        }
+      ]
+    },
+    "whenToGoBreadcrumb": {
+      "title": "When to Go",
+      "text": "Twelve countries, twelve months, one honest chart.",
+      "image": "/images/banners/when-to-go.webp",
+      "imageAlt": "A timber-framed street in Rothenburg with window flowers",
+      "seo": {
+        "title": "When to Go",
+        "description": "The best, good and quiet months to visit every Trevanto destination."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "when-to-go",
+          "label": "When to Go"
+        }
+      ]
+    },
+    "howItWorksBreadcrumb": {
+      "title": "How It Works",
+      "text": "Four steps between an idea and an airport.",
+      "image": "/images/banners/process.webp",
+      "imageAlt": "People sharing a meal around a campfire in the woods",
+      "seo": {
+        "title": "How It Works",
+        "description": "How a Trevanto trip is planned, priced, booked and looked after."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "how-it-works",
+          "label": "How It Works"
+        }
+      ]
+    },
+    "galleryBreadcrumb": {
+      "title": "Gallery",
+      "text": "Places from our routes and a few we are still thinking about.",
+      "image": "/images/banners/gallery.webp",
+      "imageAlt": "A lone tree in a lake under a violet evening sky",
+      "seo": {
+        "title": "Gallery",
+        "description": "Photographs from the places Trevanto travels to."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "gallery",
+          "label": "Gallery"
+        }
+      ]
+    },
+    "teamBreadcrumb": {
+      "title": "Our Planners",
+      "text": "Eight people. You will speak to one of them, not a call centre.",
+      "image": "/images/banners/team.webp",
+      "imageAlt": "The team working together around a wooden table",
+      "seo": {
+        "title": "Our Planners",
+        "description": "Meet the Trevanto planners and the regions each one looks after."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "our-planners",
+          "label": "Our Planners"
+        }
+      ]
+    },
+    "reviewsBreadcrumb": {
+      "title": "Traveller Reviews",
+      "text": "What people told us after they unpacked.",
+      "image": "/images/banners/reviews.webp",
+      "imageAlt": "A sharp snow-covered Himalayan ridge",
+      "seo": {
+        "title": "Traveller Reviews",
+        "description": "Reviews from Trevanto travellers, with the trip each one took."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "reviews",
+          "label": "Traveller Reviews"
+        }
+      ]
+    },
+    "blogBreadcrumb": {
+      "title": "Travel Guides",
+      "text": "Practical notes from planners who still pack their own bags.",
+      "image": "/images/banners/guides.webp",
+      "imageAlt": "A desk globe turned to Africa and Europe",
+      "seo": {
+        "title": "Travel Guides",
+        "description": "First-trip advice, packing notes and city guides written by Trevanto planners."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "travel-guides",
+          "label": "Travel Guides"
+        }
+      ]
+    },
+    "blogDetailBreadcrumb": {
+      "title": "A First Trip to Japan",
+      "text": "Where to start, how long to stay and what to book early.",
+      "image": "/images/gallery/tokyo-lantern.webp",
+      "imageAlt": "A red lantern in a Tokyo side street at night",
+      "seo": {
+        "title": "How to Plan a First Trip to Japan",
+        "description": "A planner's guide to a first visit to Japan: route, season, trains, budget and what to book early."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "travel-guides",
+          "label": "Travel Guides",
+          "url": "/travel-guides"
+        },
+        {
+          "id": "guide-details",
+          "label": "A First Trip to Japan"
+        }
+      ]
+    },
+    "faqBreadcrumb": {
+      "title": "Questions and Answers",
+      "text": "Booking, paying, changing your mind and travelling.",
+      "image": "/images/banners/faq.webp",
+      "imageAlt": "Houseboats on a leafy canal in Amsterdam",
+      "seo": {
+        "title": "Questions and Answers",
+        "description": "Answers about booking, payment, changes and travelling with Trevanto."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "faq",
+          "label": "Questions and Answers"
+        }
+      ]
+    },
+    "contactBreadcrumb": {
+      "title": "Contact Us",
+      "text": "Call, write or come in. The coffee is better than it needs to be.",
+      "image": "/images/banners/contact.webp",
+      "imageAlt": "The Manhattan skyline in orange evening light",
+      "seo": {
+        "title": "Contact Us",
+        "description": "Phone, email and office details for Trevanto in New York."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "contact-us",
+          "label": "Contact Us"
+        }
+      ]
+    },
+    "planBreadcrumb": {
+      "title": "Plan a Trip",
+      "text": "Three short steps. A planner replies within one working day.",
+      "image": "/images/banners/plan.webp",
+      "imageAlt": "A world map cut from dark wood",
+      "seo": {
+        "title": "Plan a Trip",
+        "description": "Tell Trevanto where, when and who, and receive a first route within a few days."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "plan-your-trip",
+          "label": "Plan a Trip"
+        }
+      ]
+    },
+    "giftBreadcrumb": {
+      "title": "Gift Cards",
+      "text": "For the person who already has enough things.",
+      "image": "/images/banners/gift-cards.webp",
+      "imageAlt": "A brown paper parcel tied with a pink ribbon",
+      "seo": {
+        "title": "Gift Cards",
+        "description": "Trevanto gift cards for any trip, cruise or rail journey, valid for three years."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "gift-cards",
+          "label": "Gift Cards"
+        }
+      ]
+    },
+    "privacyBreadcrumb": {
+      "title": "Privacy Policy",
+      "text": "What we keep, why we keep it and how to have it removed.",
+      "image": "/images/banners/legal.webp",
+      "imageAlt": "Mist over a forest river",
+      "seo": {
+        "title": "Privacy Policy",
+        "description": "How Trevanto collects, uses and protects personal information."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "privacy-policy",
+          "label": "Privacy Policy"
+        }
+      ]
+    },
+    "termsBreadcrumb": {
+      "title": "Terms and Conditions",
+      "text": "The agreement between you and us, in plain words.",
+      "image": "/images/banners/legal.webp",
+      "imageAlt": "Mist over a forest river",
+      "seo": {
+        "title": "Terms and Conditions",
+        "description": "The terms that apply to Trevanto bookings."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "terms-and-conditions",
+          "label": "Terms and Conditions"
+        }
+      ]
+    },
+    "cancellationBreadcrumb": {
+      "title": "Cancellation Policy",
+      "text": "What happens, and what it costs, if plans change.",
+      "image": "/images/banners/legal.webp",
+      "imageAlt": "Mist over a forest river",
+      "seo": {
+        "title": "Cancellation Policy",
+        "description": "Trevanto cancellation charges, changes and refunds."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "cancellation-policy",
+          "label": "Cancellation Policy"
+        }
+      ]
+    },
+    "sitemapBreadcrumb": {
+      "title": "Sitemap",
+      "text": "Every page on this website.",
+      "image": "/images/banners/legal.webp",
+      "imageAlt": "Mist over a forest river",
+      "seo": {
+        "title": "Sitemap",
+        "description": "A list of every page on the Trevanto website."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "sitemap",
+          "label": "Sitemap"
+        }
+      ]
+    },
+    "Footer": {
+      "description": "Escorted tours, cruises, rail journeys and made-to-order trips, planned in New York by people who have been there.",
+      "newsletter": {
+        "title": "One useful email a month",
+        "text": "New routes, honest season notes and early dates.",
+        "label": "Your email address",
+        "placeholder": "name@email.com",
+        "button": "Subscribe",
+        "sendingText": "Sending",
+        "success": {
+          "title": "You are on the list",
+          "message": "The next letter goes out on the first Tuesday of the month."
+        },
+        "closeLabel": "Close message"
+      },
+      "socialLabel": "Social media",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "PiInstagramLogo",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "PiFacebookLogo",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "PiYoutubeLogo",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        },
+        {
+          "id": "x",
+          "icon": "PiXLogo",
+          "label": "X",
+          "url": "https://x.com/"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "quick-links",
+          "title": "Quick Links",
+          "links": [
+            {
+              "id": "home",
+              "label": "Home",
+              "url": "/"
+            },
+            {
+              "id": "about-us",
+              "label": "About",
+              "url": "/about-us"
+            },
+            {
+              "id": "destinations",
+              "label": "Destinations",
+              "url": "/destinations"
+            },
+            {
+              "id": "packages",
+              "label": "Packages",
+              "url": "/packages"
+            },
+            {
+              "id": "services",
+              "label": "Services",
+              "url": "/services"
+            },
+            {
+              "id": "contact-us",
+              "label": "Contact",
+              "url": "/contact-us"
+            }
+          ]
+        },
+        {
+          "id": "planning",
+          "title": "Planning",
+          "links": [
+            {
+              "id": "how-it-works",
+              "label": "How It Works",
+              "url": "/how-it-works"
+            },
+            {
+              "id": "reviews",
+              "label": "Reviews",
+              "url": "/reviews"
+            },
+            {
+              "id": "our-planners",
+              "label": "Our Planners",
+              "url": "/our-planners"
+            },
+            {
+              "id": "faq",
+              "label": "FAQ",
+              "url": "/faq"
+            },
+            {
+              "id": "gallery",
+              "label": "Gallery",
+              "url": "/gallery"
+            },
+            {
+              "id": "travel-insurance",
+              "label": "Travel Insurance",
+              "url": "/travel-insurance"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "title": "Services",
+          "links": [
+            {
+              "id": "planning",
+              "label": "Tailor-Made Planning",
+              "url": "/services/service-details"
+            },
+            {
+              "id": "flights",
+              "label": "Flights and Fares",
+              "url": "/services/service-details"
+            },
+            {
+              "id": "stays",
+              "label": "Hotels and Villas",
+              "url": "/services/service-details"
+            },
+            {
+              "id": "visas",
+              "label": "Visas and Paperwork",
+              "url": "/services/service-details"
+            },
+            {
+              "id": "self-drive",
+              "label": "Self-Drive Routes",
+              "url": "/services/service-details"
+            },
+            {
+              "id": "dining",
+              "label": "Restaurants and Tickets",
+              "url": "/services/service-details"
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Contact",
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
+      "bottomLinks": [
+        {
+          "id": "privacy-policy",
+          "label": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "id": "terms-and-conditions",
+          "label": "Terms and Conditions",
+          "url": "/terms-and-conditions"
+        },
+        {
+          "id": "cancellation-policy",
+          "label": "Cancellation Policy",
+          "url": "/cancellation-policy"
+        },
+        {
+          "id": "sitemap",
+          "label": "Sitemap",
+          "url": "/sitemap"
+        }
+      ],
+      "copyrightText": "© 2026 Trevanto Journeys. All rights reserved.",
+      "poweredBy": {
+        "text": "Powered by",
+        "label": "Lestow",
+        "url": "https://lestow.com"
+      }
+    }
+  },
+  "categories": {
+    "TravelTourism": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "TravelHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Trevanto home",
+              "mainNavLabel": "Main menu",
+              "mobileNavLabel": "Mobile menu",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu",
+              "phoneText": "+1 0000000000",
+              "phoneUrl": "tel:+10000000000",
+              "buttonText": "Plan a Trip",
+              "buttonUrl": "/plan-your-trip",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "id": "about-us",
+                  "label": "About",
+                  "url": "/about-us"
+                },
+                {
+                  "id": "destinations",
+                  "label": "Destinations",
+                  "url": "/destinations"
+                },
+                {
+                  "id": "packages",
+                  "label": "Packages",
+                  "url": "/packages"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "/services"
+                },
+                {
+                  "id": "gallery",
+                  "label": "Gallery",
+                  "url": "/gallery"
+                },
+                {
+                  "id": "travel-guides",
+                  "label": "Blog",
+                  "url": "/travel-guides"
+                },
+                {
+                  "id": "contact-us",
+                  "label": "Contact",
+                  "url": "/contact-us"
+                }
+              ]
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "TravelHero1": {
+              "title": "Go further than the first page of results.",
+              "text": "We plan escorted tours, cruises, rail journeys and one-off trips to twelve countries, and we have been to every one of them.",
+              "photos": [
+                {
+                  "id": "braies",
+                  "image": "/images/hero/lake-braies.webp",
+                  "imageAlt": "A rowing boat on the green water of Lake Braies"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "TravelAboutUs1": {
+              "title": "We started with one route and a borrowed desk.",
+              "titleHighlight": "Now eight planners look after twelve countries.",
+              "paragraphs": [
+                "Trevanto opened in New York in 2009 with a single walking trip in the Dolomites. People came back and asked where else we would go, so we hired people who knew the answer.",
+                "You deal with one planner from the first call until you are home. They choose the rooms, they know the drivers, and they pick up the phone when a train is cancelled."
+              ],
+              "image": "/images/about/planners-at-work.webp",
+              "imageAlt": "Trevanto planners at their desks in the New York office",
+              "figures": [
+                {
+                  "id": "years",
+                  "label": "years of planning trips",
+                  "value": "17"
+                },
+                {
+                  "id": "trips",
+                  "label": "trips run last year",
+                  "value": "640"
+                },
+                {
+                  "id": "return",
+                  "label": "of travellers book again",
+                  "value": "71%"
+                }
+              ],
+              "buttonText": "More about us",
+              "buttonUrl": "/about-us"
+            }
+          }
+        },
+        "Destinations": {
+          "variants": {
+            "TravelDestinations1": {
+              "title": "Twelve countries,",
+              "titleHighlight": "known properly",
+              "text": "We would rather know a few places well. Each one has a planner who has lived, worked or guided there.",
+              "buttonText": "See all destinations",
+              "buttonUrl": "/destinations",
+              "labels": {
+                "season": "Best months",
+                "from": "from",
+                "currency": "$",
+                "days": "days"
+              },
+              "items": [
+                {
+                  "id": "italy",
+                  "name": "Italy",
+                  "region": "europe",
+                  "text": "Canals, hill towns and long lunches",
+                  "days": 9,
+                  "price": 2890,
+                  "season": "April to June",
+                  "image": "/images/destinations/italy.webp",
+                  "imageAlt": "The Rialto Bridge in Venice with gondolas below",
+                  "months": [
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "good",
+                    "best",
+                    "best",
+                    "quiet",
+                    "quiet"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "portugal",
+                  "name": "Portugal",
+                  "region": "europe",
+                  "text": "Tiled streets, river wine and surf",
+                  "days": 8,
+                  "price": 1980,
+                  "season": "March to June",
+                  "image": "/images/destinations/portugal.webp",
+                  "imageAlt": "Coloured houses on the Douro riverfront in Porto",
+                  "months": [
+                    "quiet",
+                    "quiet",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "good",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "iceland",
+                  "name": "Iceland",
+                  "region": "europe",
+                  "text": "Waterfalls in summer, aurora in winter",
+                  "days": 8,
+                  "price": 3450,
+                  "season": "June to August",
+                  "image": "/images/destinations/iceland.webp",
+                  "imageAlt": "Seljalandsfoss waterfall at sunset",
+                  "months": [
+                    "good",
+                    "good",
+                    "good",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "good",
+                    "quiet",
+                    "good"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "norway",
+                  "name": "Norway",
+                  "region": "europe",
+                  "text": "Fjords, islands and northern light",
+                  "days": 8,
+                  "price": 3420,
+                  "season": "May to August",
+                  "image": "/images/destinations/norway.webp",
+                  "imageAlt": "Green aurora above a still fjord",
+                  "months": [
+                    "good",
+                    "good",
+                    "good",
+                    "quiet",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet",
+                    "quiet",
+                    "good"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "turkey",
+                  "name": "Turkey",
+                  "region": "europe",
+                  "text": "Bosphorus ferries and cave hotels",
+                  "days": 9,
+                  "price": 2140,
+                  "season": "April, May, October",
+                  "image": "/images/destinations/turkey.webp",
+                  "imageAlt": "Galata Tower above the rooftops of Istanbul",
+                  "months": [
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "good",
+                    "good",
+                    "good",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "japan",
+                  "name": "Japan",
+                  "region": "asia",
+                  "text": "Temples, trains and tiny counters",
+                  "days": 11,
+                  "price": 4280,
+                  "season": "March, April, November",
+                  "image": "/images/destinations/japan.webp",
+                  "imageAlt": "A pagoda above Kyoto at dusk",
+                  "months": [
+                    "good",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "good"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "thailand",
+                  "name": "Thailand",
+                  "region": "asia",
+                  "text": "Limestone islands and night markets",
+                  "days": 10,
+                  "price": 1860,
+                  "season": "November to March",
+                  "image": "/images/destinations/thailand.webp",
+                  "imageAlt": "Longtail boats on the beach at Railay",
+                  "months": [
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "indonesia",
+                  "name": "Indonesia",
+                  "region": "asia",
+                  "text": "Rice terraces, temples and reef",
+                  "days": 10,
+                  "price": 2060,
+                  "season": "May to September",
+                  "image": "/images/destinations/indonesia.webp",
+                  "imageAlt": "Tanah Lot temple at sunset in Bali",
+                  "months": [
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet",
+                    "quiet"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "kenya",
+                  "name": "Kenya",
+                  "region": "africa",
+                  "text": "Big skies and early game drives",
+                  "days": 8,
+                  "price": 4650,
+                  "season": "July to October",
+                  "image": "/images/destinations/kenya.webp",
+                  "imageAlt": "A safari vehicle at sunset in the Maasai Mara",
+                  "months": [
+                    "best",
+                    "best",
+                    "good",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "quiet",
+                    "good"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "egypt",
+                  "name": "Egypt",
+                  "region": "africa",
+                  "text": "Tombs, temples and slow days on the Nile",
+                  "days": 9,
+                  "price": 2390,
+                  "season": "October to March",
+                  "image": "/images/destinations/egypt.webp",
+                  "imageAlt": "The Sphinx in front of a pyramid at Giza",
+                  "months": [
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "peru",
+                  "name": "Peru",
+                  "region": "americas",
+                  "text": "The Sacred Valley and the citadel above it",
+                  "days": 8,
+                  "price": 3080,
+                  "season": "May to September",
+                  "image": "/images/destinations/peru.webp",
+                  "imageAlt": "Clouds lifting from Machu Picchu",
+                  "months": [
+                    "quiet",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "good",
+                    "quiet"
+                  ],
+                  "url": "/destinations/destination-details"
+                },
+                {
+                  "id": "canada",
+                  "name": "Canada",
+                  "region": "americas",
+                  "text": "Turquoise lakes and Rocky Mountain trails",
+                  "days": 9,
+                  "price": 3360,
+                  "season": "June to September",
+                  "image": "/images/destinations/canada.webp",
+                  "imageAlt": "Moraine Lake reflecting its ten peaks",
+                  "months": [
+                    "good",
+                    "good",
+                    "quiet",
+                    "quiet",
+                    "good",
+                    "best",
+                    "best",
+                    "best",
+                    "best",
+                    "good",
+                    "quiet",
+                    "good"
+                  ],
+                  "url": "/destinations/destination-details"
+                }
+              ]
+            },
+            "TravelDestinations2": {
+              "title": "Where would you",
+              "titleHighlight": "like to go?",
+              "text": "Prices are per person for a typical trip of the length shown, with two people sharing a room.",
+              "labels": {
+                "season": "Best months",
+                "from": "from",
+                "currency": "$",
+                "days": "days"
+              },
+              "filterLabel": "Filter by region",
+              "allLabel": "All regions",
+              "filters": [
+                {
+                  "id": "europe",
+                  "label": "Europe"
+                },
+                {
+                  "id": "asia",
+                  "label": "Asia"
+                },
+                {
+                  "id": "africa",
+                  "label": "Africa"
+                },
+                {
+                  "id": "americas",
+                  "label": "Americas"
+                }
+              ]
+            }
+          }
+        },
+        "Packages": {
+          "variants": {
+            "TravelPackages1": {
+              "title": "Trips people",
+              "titleHighlight": "book twice",
+              "text": "Stays, transfers, guides and most meals are in the price. Flights are quoted separately so you can use your points.",
+              "packageIds": [
+                "italy-by-rail",
+                "sacred-valley",
+                "kenya-safari",
+                "japan-golden-route"
+              ],
+              "buttonText": "View all packages",
+              "buttonUrl": "/packages",
+              "labels": {
+                "days": "days",
+                "group": "Up to {count} people",
+                "from": "From",
+                "perPerson": "per person",
+                "currency": "$"
+              },
+              "items": [
+                {
+                  "id": "italy-by-rail",
+                  "title": "Dolomites, Venice and Rome",
+                  "country": "Italy",
+                  "region": "europe",
+                  "days": 9,
+                  "group": 12,
+                  "price": 2890,
+                  "image": "/images/packages/venice-grand-canal.webp",
+                  "imageAlt": "Santa Maria della Salute on the Grand Canal",
+                  "route": [
+                    "Dolomites",
+                    "Venice",
+                    "Florence",
+                    "Rome"
+                  ]
+                },
+                {
+                  "id": "japan-golden-route",
+                  "title": "Tokyo to Kyoto by Mount Fuji",
+                  "country": "Japan",
+                  "region": "asia",
+                  "days": 11,
+                  "group": 12,
+                  "price": 4280,
+                  "image": "/images/packages/mount-fuji-blossom.webp",
+                  "imageAlt": "Mount Fuji framed by cherry blossom",
+                  "route": [
+                    "Tokyo",
+                    "Hakone",
+                    "Takayama",
+                    "Kyoto"
+                  ]
+                },
+                {
+                  "id": "sacred-valley",
+                  "title": "Sacred Valley and Machu Picchu",
+                  "country": "Peru",
+                  "region": "americas",
+                  "days": 8,
+                  "group": 10,
+                  "price": 3080,
+                  "image": "/images/packages/machu-picchu.webp",
+                  "imageAlt": "The terraces of Machu Picchu in full sun",
+                  "route": [
+                    "Lima",
+                    "Cusco",
+                    "Ollantaytambo",
+                    "Machu Picchu"
+                  ]
+                },
+                {
+                  "id": "nile-valley",
+                  "title": "Cairo, Luxor and the Nile",
+                  "country": "Egypt",
+                  "region": "africa",
+                  "days": 9,
+                  "group": 14,
+                  "price": 2390,
+                  "image": "/images/packages/giza-pyramid.webp",
+                  "imageAlt": "A pyramid at Giza with horses in front",
+                  "route": [
+                    "Cairo",
+                    "Luxor",
+                    "Edfu",
+                    "Aswan"
+                  ]
+                },
+                {
+                  "id": "iceland-ring-road",
+                  "title": "Iceland Ring Road",
+                  "country": "Iceland",
+                  "region": "europe",
+                  "days": 8,
+                  "group": 10,
+                  "price": 3450,
+                  "image": "/images/packages/vestrahorn-iceland.webp",
+                  "imageAlt": "Vestrahorn mountain above a black sand bay",
+                  "route": [
+                    "Reykjavik",
+                    "Vik",
+                    "Hofn",
+                    "Akureyri"
+                  ]
+                },
+                {
+                  "id": "fjord-walks",
+                  "title": "Fjord Walks of Norway",
+                  "country": "Norway",
+                  "region": "europe",
+                  "days": 8,
+                  "group": 10,
+                  "price": 3420,
+                  "image": "/images/packages/fjord-walker.webp",
+                  "imageAlt": "A walker with a red backpack looking over a fjord",
+                  "route": [
+                    "Bergen",
+                    "Flåm",
+                    "Aurland",
+                    "Geiranger"
+                  ]
+                },
+                {
+                  "id": "kenya-safari",
+                  "title": "Amboseli to the Maasai Mara",
+                  "country": "Kenya",
+                  "region": "africa",
+                  "days": 8,
+                  "group": 6,
+                  "price": 4650,
+                  "image": "/images/packages/giraffe-sunset.webp",
+                  "imageAlt": "A giraffe feeding on an acacia at sunset",
+                  "route": [
+                    "Nairobi",
+                    "Amboseli",
+                    "Naivasha",
+                    "Maasai Mara"
+                  ]
+                },
+                {
+                  "id": "bali-slow",
+                  "title": "Bali at Walking Pace",
+                  "country": "Indonesia",
+                  "region": "asia",
+                  "days": 10,
+                  "group": 12,
+                  "price": 2060,
+                  "image": "/images/packages/bali-rice-terraces.webp",
+                  "imageAlt": "Palm-lined rice terraces near Ubud",
+                  "route": [
+                    "Ubud",
+                    "Sidemen",
+                    "Munduk",
+                    "Sanur"
+                  ]
+                },
+                {
+                  "id": "canadian-rockies",
+                  "title": "Banff, Jasper and the Lakes",
+                  "country": "Canada",
+                  "region": "americas",
+                  "days": 9,
+                  "group": 12,
+                  "price": 3360,
+                  "image": "/images/packages/moraine-lake.webp",
+                  "imageAlt": "Moraine Lake in first light",
+                  "route": [
+                    "Calgary",
+                    "Banff",
+                    "Lake Louise",
+                    "Jasper"
+                  ]
+                },
+                {
+                  "id": "portugal-coast",
+                  "title": "Lisbon to Porto, Slowly",
+                  "country": "Portugal",
+                  "region": "europe",
+                  "days": 8,
+                  "group": 12,
+                  "price": 1980,
+                  "image": "/images/packages/lisbon-tram.webp",
+                  "imageAlt": "A yellow tram in the old centre of Lisbon",
+                  "route": [
+                    "Lisbon",
+                    "Sintra",
+                    "Coimbra",
+                    "Porto"
+                  ]
+                },
+                {
+                  "id": "istanbul-cappadocia",
+                  "title": "Istanbul and Cappadocia",
+                  "country": "Turkey",
+                  "region": "europe",
+                  "days": 9,
+                  "group": 14,
+                  "price": 2140,
+                  "image": "/images/packages/blue-mosque.webp",
+                  "imageAlt": "The domes and minarets of the Blue Mosque",
+                  "route": [
+                    "Istanbul",
+                    "Ankara",
+                    "Göreme",
+                    "Antalya"
+                  ]
+                },
+                {
+                  "id": "andaman-islands",
+                  "title": "Andaman Island Hopping",
+                  "country": "Thailand",
+                  "region": "asia",
+                  "days": 10,
+                  "group": 12,
+                  "price": 1860,
+                  "image": "/images/packages/phi-phi-islands.webp",
+                  "imageAlt": "The twin bays of Phi Phi at sunrise",
+                  "route": [
+                    "Phuket",
+                    "Phi Phi",
+                    "Koh Lanta",
+                    "Krabi"
+                  ]
+                }
+              ]
+            },
+            "TravelPackages2": {
+              "title": "Pick a route,",
+              "titleHighlight": "then make it yours",
+              "text": "Every package can be shortened, extended or run privately on your own dates.",
+              "filterLabel": "Filter by region",
+              "allLabel": "All regions",
+              "filters": [
+                {
+                  "id": "europe",
+                  "label": "Europe"
+                },
+                {
+                  "id": "asia",
+                  "label": "Asia"
+                },
+                {
+                  "id": "africa",
+                  "label": "Africa"
+                },
+                {
+                  "id": "americas",
+                  "label": "Americas"
+                }
+              ],
+              "labels": {
+                "days": "days",
+                "group": "Up to {count} people",
+                "from": "From",
+                "perPerson": "per person",
+                "currency": "$"
+              }
+            },
+            "TravelPackages4": {
+              "title": "Walking trips",
+              "titleHighlight": "leaving soon",
+              "packageIds": [
+                "sacred-valley",
+                "fjord-walks"
+              ],
+              "buttonText": "View all packages",
+              "buttonUrl": "/packages",
+              "labels": {
+                "days": "days",
+                "group": "Up to {count} people",
+                "from": "From",
+                "perPerson": "per person",
+                "currency": "$"
+              }
+            },
+            "TravelPackages5": {
+              "title": "Trips to Italy",
+              "titleHighlight": "and close by",
+              "packageIds": [
+                "italy-by-rail",
+                "portugal-coast"
+              ],
+              "buttonText": "View all packages",
+              "buttonUrl": "/packages",
+              "labels": {
+                "days": "days",
+                "group": "Up to {count} people",
+                "from": "From",
+                "perPerson": "per person",
+                "currency": "$"
+              }
+            }
+          }
+        },
+        "TripTypes": {
+          "variants": {
+            "TravelTripTypes1": {
+              "title": "What kind of trip",
+              "titleHighlight": "are you after?",
+              "text": "Eight ways to travel, each looked after by somebody who takes that kind of trip themselves.",
+              "buttonText": "All trip types",
+              "buttonUrl": "/trip-types",
+              "items": [
+                {
+                  "id": "honeymoons",
+                  "title": "Honeymoons",
+                  "text": "Quiet rooms, private transfers and no 6 am starts.",
+                  "length": "7 to 14 days",
+                  "image": "/images/trip-types/honeymoons.webp",
+                  "imageAlt": "A swing beneath a palm on a white beach",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "family-holidays",
+                  "title": "Family Holidays",
+                  "text": "Shorter drives, connecting rooms and pools that open early.",
+                  "length": "7 to 12 days",
+                  "image": "/images/trip-types/family-holidays.webp",
+                  "imageAlt": "A family of three at the edge of the sea",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "walking-trekking",
+                  "title": "Walking and Trekking",
+                  "text": "Graded routes with your bag moved ahead for you.",
+                  "length": "5 to 14 days",
+                  "image": "/images/trip-types/walking-trekking.webp",
+                  "imageAlt": "Hikers on a mountain trail below snowy peaks",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "wildlife",
+                  "title": "Wildlife",
+                  "text": "Small vehicles, good guides and time to wait.",
+                  "length": "6 to 12 days",
+                  "image": "/images/trip-types/wildlife.webp",
+                  "imageAlt": "An acacia tree on the savanna at sunrise",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "food-wine",
+                  "title": "Food and Wine",
+                  "text": "Markets, cellars and tables that are hard to get.",
+                  "length": "4 to 10 days",
+                  "image": "/images/trip-types/food-wine.webp",
+                  "imageAlt": "A plated course on a restaurant table",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "city-breaks",
+                  "title": "City Breaks",
+                  "text": "Three or four nights with the queues already skipped.",
+                  "length": "3 to 5 days",
+                  "image": "/images/trip-types/city-breaks.webp",
+                  "imageAlt": "The Thames and Tower Bridge from above",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "winter-lights",
+                  "title": "Winter and Aurora",
+                  "text": "Snow, saunas and the best odds on a clear sky.",
+                  "length": "5 to 8 days",
+                  "image": "/images/trip-types/winter-lights.webp",
+                  "imageAlt": "Pink and green aurora over a snow field",
+                  "url": "/trip-types/trip-type-details"
+                },
+                {
+                  "id": "small-groups",
+                  "title": "Small Groups",
+                  "text": "Never more than fourteen people and one leader.",
+                  "length": "7 to 12 days",
+                  "image": "/images/trip-types/small-groups.webp",
+                  "imageAlt": "Friends looking at a camera in the mountains",
+                  "url": "/trip-types/trip-type-details"
+                }
+              ]
+            },
+            "TravelTripTypes2": {
+              "title": "Eight ways",
+              "titleHighlight": "to spend a holiday",
+              "text": "Each one is looked after by somebody who takes that kind of trip themselves."
+            }
+          }
+        },
+        "BestTime": {
+          "variants": {
+            "TravelBestTime1": {
+              "title": "Got the dates?",
+              "titleHighlight": "Start from there",
+              "text": "Three places our planners recommend right now.",
+              "buttonText": "See the full year chart",
+              "buttonUrl": "/when-to-go",
+              "monthsLabel": "Choose a month",
+              "defaultMonth": "april",
+              "months": [
+                {
+                  "id": "january",
+                  "name": "January",
+                  "short": "Jan",
+                  "title": "Sun, sand or aurora",
+                  "places": [
+                    {
+                      "destinationId": "thailand",
+                      "temperature": "82°F",
+                      "note": "Calm seas on the Andaman coast"
+                    },
+                    {
+                      "destinationId": "egypt",
+                      "temperature": "68°F",
+                      "note": "Cool enough for the Valley of the Kings"
+                    },
+                    {
+                      "destinationId": "norway",
+                      "temperature": "25°F",
+                      "note": "Long nights and strong aurora odds"
+                    }
+                  ]
+                },
+                {
+                  "id": "february",
+                  "name": "February",
+                  "short": "Feb",
+                  "title": "Dry plains, dark skies",
+                  "places": [
+                    {
+                      "destinationId": "kenya",
+                      "temperature": "80°F",
+                      "note": "Dry plains and newborn calves"
+                    },
+                    {
+                      "destinationId": "thailand",
+                      "temperature": "84°F",
+                      "note": "The driest month of the year"
+                    },
+                    {
+                      "destinationId": "iceland",
+                      "temperature": "33°F",
+                      "note": "Ice caves open and dark skies"
+                    }
+                  ]
+                },
+                {
+                  "id": "march",
+                  "name": "March",
+                  "short": "Mar",
+                  "title": "Blossom starts early",
+                  "places": [
+                    {
+                      "destinationId": "japan",
+                      "temperature": "54°F",
+                      "note": "Plum, then cherry blossom from the south"
+                    },
+                    {
+                      "destinationId": "egypt",
+                      "temperature": "75°F",
+                      "note": "Last comfortable weeks on the Nile"
+                    },
+                    {
+                      "destinationId": "portugal",
+                      "temperature": "62°F",
+                      "note": "Wild flowers and empty surf beaches"
+                    }
+                  ]
+                },
+                {
+                  "id": "april",
+                  "name": "April",
+                  "short": "Apr",
+                  "title": "Blossom and hill towns",
+                  "places": [
+                    {
+                      "destinationId": "japan",
+                      "temperature": "60°F",
+                      "note": "Cherry blossom in Kyoto and Tokyo"
+                    },
+                    {
+                      "destinationId": "italy",
+                      "temperature": "64°F",
+                      "note": "Hill towns before the crowds"
+                    },
+                    {
+                      "destinationId": "turkey",
+                      "temperature": "61°F",
+                      "note": "Tulips in the parks of Istanbul"
+                    }
+                  ]
+                },
+                {
+                  "id": "may",
+                  "name": "May",
+                  "short": "May",
+                  "title": "The quiet shoulder",
+                  "places": [
+                    {
+                      "destinationId": "portugal",
+                      "temperature": "70°F",
+                      "note": "Warm days and quiet beaches"
+                    },
+                    {
+                      "destinationId": "peru",
+                      "temperature": "66°F",
+                      "note": "Green valleys after the rain"
+                    },
+                    {
+                      "destinationId": "norway",
+                      "temperature": "55°F",
+                      "note": "Orchards in flower on the fjords"
+                    }
+                  ]
+                },
+                {
+                  "id": "june",
+                  "name": "June",
+                  "short": "Jun",
+                  "title": "Long days begin",
+                  "places": [
+                    {
+                      "destinationId": "iceland",
+                      "temperature": "54°F",
+                      "note": "Midnight sun and open mountain roads"
+                    },
+                    {
+                      "destinationId": "canada",
+                      "temperature": "66°F",
+                      "note": "Lakes thaw to full turquoise"
+                    },
+                    {
+                      "destinationId": "italy",
+                      "temperature": "78°F",
+                      "note": "Dolomite huts open for walkers"
+                    }
+                  ]
+                },
+                {
+                  "id": "july",
+                  "name": "July",
+                  "short": "Jul",
+                  "title": "Migration and islands",
+                  "places": [
+                    {
+                      "destinationId": "kenya",
+                      "temperature": "74°F",
+                      "note": "The migration reaches the Mara"
+                    },
+                    {
+                      "destinationId": "indonesia",
+                      "temperature": "81°F",
+                      "note": "Dry, breezy and good for diving"
+                    },
+                    {
+                      "destinationId": "norway",
+                      "temperature": "63°F",
+                      "note": "Light until after eleven"
+                    }
+                  ]
+                },
+                {
+                  "id": "august",
+                  "name": "August",
+                  "short": "Aug",
+                  "title": "High trails, clear views",
+                  "places": [
+                    {
+                      "destinationId": "peru",
+                      "temperature": "67°F",
+                      "note": "Clear mornings at Machu Picchu"
+                    },
+                    {
+                      "destinationId": "indonesia",
+                      "temperature": "81°F",
+                      "note": "Reliable sun in Bali and Lombok"
+                    },
+                    {
+                      "destinationId": "canada",
+                      "temperature": "72°F",
+                      "note": "Warmest water, highest trails open"
+                    }
+                  ]
+                },
+                {
+                  "id": "september",
+                  "name": "September",
+                  "short": "Sep",
+                  "title": "Harvest time",
+                  "places": [
+                    {
+                      "destinationId": "italy",
+                      "temperature": "76°F",
+                      "note": "Grape harvest in Tuscany"
+                    },
+                    {
+                      "destinationId": "kenya",
+                      "temperature": "77°F",
+                      "note": "River crossings continue"
+                    },
+                    {
+                      "destinationId": "portugal",
+                      "temperature": "77°F",
+                      "note": "Harvest on the Douro"
+                    }
+                  ]
+                },
+                {
+                  "id": "october",
+                  "name": "October",
+                  "short": "Oct",
+                  "title": "Balloons and the Nile",
+                  "places": [
+                    {
+                      "destinationId": "turkey",
+                      "temperature": "67°F",
+                      "note": "Balloon mornings with stable wind"
+                    },
+                    {
+                      "destinationId": "egypt",
+                      "temperature": "85°F",
+                      "note": "The Nile season begins"
+                    },
+                    {
+                      "destinationId": "japan",
+                      "temperature": "65°F",
+                      "note": "First colour in the northern hills"
+                    }
+                  ]
+                },
+                {
+                  "id": "november",
+                  "name": "November",
+                  "short": "Nov",
+                  "title": "Maples and good light",
+                  "places": [
+                    {
+                      "destinationId": "japan",
+                      "temperature": "56°F",
+                      "note": "Maples turn in Kyoto"
+                    },
+                    {
+                      "destinationId": "egypt",
+                      "temperature": "76°F",
+                      "note": "The best light of the year"
+                    },
+                    {
+                      "destinationId": "thailand",
+                      "temperature": "83°F",
+                      "note": "The rain ends, prices still low"
+                    }
+                  ]
+                },
+                {
+                  "id": "december",
+                  "name": "December",
+                  "short": "Dec",
+                  "title": "Warm escapes, white nights",
+                  "places": [
+                    {
+                      "destinationId": "thailand",
+                      "temperature": "81°F",
+                      "note": "Dry season in full swing"
+                    },
+                    {
+                      "destinationId": "egypt",
+                      "temperature": "68°F",
+                      "note": "Clear days for Luxor and Aswan"
+                    },
+                    {
+                      "destinationId": "norway",
+                      "temperature": "28°F",
+                      "note": "Aurora and Christmas markets"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Journey": {
+          "variants": {
+            "TravelJourney1": {
+              "title": "Nine days",
+              "titleHighlight": "from lake to Colosseum",
+              "text": "Our most booked route, by rail, boat and the odd chairlift.",
+              "image": "/images/package/boat-on-braies.webp",
+              "imageAlt": "The bow of a wooden boat on Lake Braies",
+              "buttonText": "View all packages",
+              "buttonUrl": "/packages",
+              "stops": [
+                {
+                  "id": "stop-1",
+                  "days": "Day 1 to 3",
+                  "title": "Lake Braies",
+                  "text": "Row out on the lake before the day visitors arrive."
+                },
+                {
+                  "id": "stop-2",
+                  "days": "Day 4 to 5",
+                  "title": "Venice",
+                  "text": "Reach the city by water. Stay two evenings, when it is at its best."
+                },
+                {
+                  "id": "stop-3",
+                  "days": "Day 6 to 7",
+                  "title": "Florence",
+                  "text": "The Uffizi late in the day and a cooking class across the river."
+                },
+                {
+                  "id": "stop-4",
+                  "days": "Day 8 to 9",
+                  "title": "Rome",
+                  "text": "The Colosseum at dusk, then a last long dinner in Trastevere."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "TravelTestimonials1": {
+              "title": "After the trip,",
+              "titleHighlight": "in their words",
+              "listLabel": "Choose a review",
+              "buttonText": "Read all reviews",
+              "buttonUrl": "/reviews",
+              "items": [
+                {
+                  "id": "grace-miller",
+                  "name": "Grace Miller",
+                  "city": "Boston",
+                  "trip": "Dolomites, Venice and Rome",
+                  "text": "We had done Italy twice on our own. This was the first time we did not spend it looking at a phone. The hut lunch above Cortina is still the meal we talk about.",
+                  "image": "/images/package/colosseum-dusk.webp",
+                  "imageAlt": "The Colosseum lit at dusk",
+                  "avatar": "/images/testimonials/client-1.webp",
+                  "avatarAlt": "Portrait of Grace Miller"
+                },
+                {
+                  "id": "hannah-cole",
+                  "name": "Hannah Cole",
+                  "city": "Denver",
+                  "trip": "Iceland Ring Road",
+                  "text": "A storm closed the road on day four. Theo had a new route and a warm hotel sorted before we finished breakfast.",
+                  "image": "/images/packages/vestrahorn-iceland.webp",
+                  "imageAlt": "Vestrahorn mountain in Iceland",
+                  "avatar": "/images/testimonials/client-2.webp",
+                  "avatarAlt": "Portrait of Hannah Cole"
+                },
+                {
+                  "id": "sofia-lane",
+                  "name": "Sofia Lane",
+                  "city": "Chicago",
+                  "trip": "Tokyo to Kyoto by Mount Fuji",
+                  "text": "Daniel booked us a counter with six seats and wrote out what to say at the door. Nothing on the trip felt like a tour.",
+                  "image": "/images/packages/mount-fuji-blossom.webp",
+                  "imageAlt": "Mount Fuji and cherry blossom",
+                  "avatar": "/images/testimonials/client-3.webp",
+                  "avatarAlt": "Portrait of Sofia Lane"
+                },
+                {
+                  "id": "jess-park",
+                  "name": "Jess Park",
+                  "city": "Seattle",
+                  "trip": "Banff, Jasper and the Lakes",
+                  "text": "Two children under ten and nobody cried in the car. The short drives were not an accident, somebody had thought about it.",
+                  "image": "/images/packages/moraine-lake.webp",
+                  "imageAlt": "Moraine Lake in Canada",
+                  "avatar": "/images/testimonials/client-4.webp",
+                  "avatarAlt": "Portrait of Jess Park"
+                },
+                {
+                  "id": "maya-chen",
+                  "name": "Maya Chen",
+                  "city": "San Francisco",
+                  "trip": "Amboseli to the Maasai Mara",
+                  "text": "Six people in the vehicle and a guide who was happy to sit still for an hour. We saw the cheetah because of that.",
+                  "image": "/images/packages/giraffe-sunset.webp",
+                  "imageAlt": "A giraffe at sunset in Kenya",
+                  "avatar": "/images/testimonials/client-5.webp",
+                  "avatarAlt": "Portrait of Maya Chen"
+                },
+                {
+                  "id": "owen-briggs",
+                  "name": "Owen Briggs",
+                  "city": "Portland",
+                  "trip": "The West Highland Line",
+                  "text": "Left-hand seats the whole way, as promised. My father worked on the railways and I have never seen him so happy.",
+                  "image": "/images/rail/highland-viaduct.webp",
+                  "imageAlt": "A steam train on a viaduct",
+                  "avatar": "/images/testimonials/client-6.webp",
+                  "avatarAlt": "Portrait of Owen Briggs"
+                }
+              ]
+            }
+          }
+        },
+        "Blogs": {
+          "variants": {
+            "TravelBlogs1": {
+              "title": "From our",
+              "titleHighlight": "travel guides",
+              "text": "Short, practical and written by the people who plan the trips.",
+              "buttonText": "All travel guides",
+              "buttonUrl": "/travel-guides",
+              "items": [
+                {
+                  "id": "first-trip-japan",
+                  "title": "How to plan a first trip to Japan",
+                  "excerpt": "Start with two cities and one mountain town. Leave the rest for next time, because there will be one.",
+                  "image": "/images/blog/tokyo-shopfront.webp",
+                  "imageAlt": "An old wooden shopfront in Tokyo",
+                  "category": "Planning",
+                  "date": "2 December 2026",
+                  "readTime": "9 min read",
+                  "url": "/travel-guides/guide-details"
+                },
+                {
+                  "id": "pack-iceland",
+                  "title": "What to pack for Iceland in any season",
+                  "excerpt": "Four layers, one good shell and why you should leave the umbrella at home.",
+                  "image": "/images/blog/iceland-canyon.webp",
+                  "imageAlt": "A river running through Fjaðrárgljúfur canyon",
+                  "category": "Packing",
+                  "date": "21 November 2026",
+                  "readTime": "6 min read",
+                  "url": "/travel-guides/guide-details"
+                },
+                {
+                  "id": "window-seat",
+                  "title": "Which side of the plane to sit on",
+                  "excerpt": "The seats with the view on nine popular routes, and how to get one without paying extra.",
+                  "image": "/images/blog/window-seat.webp",
+                  "imageAlt": "Sunlit clouds under an aircraft wing",
+                  "category": "Flights",
+                  "date": "8 November 2026",
+                  "readTime": "5 min read",
+                  "url": "/travel-guides/guide-details"
+                },
+                {
+                  "id": "istanbul-food",
+                  "title": "Eating in Istanbul for three days",
+                  "excerpt": "From simit on the ferry to a long dinner of small plates in Kadıköy.",
+                  "image": "/images/blog/istanbul-grill.webp",
+                  "imageAlt": "A platter of grilled meat, bread and sauces",
+                  "category": "Food",
+                  "date": "26 October 2026",
+                  "readTime": "7 min read",
+                  "url": "/travel-guides/guide-details"
+                },
+                {
+                  "id": "prague-weekend",
+                  "title": "A weekend in Prague without the queues",
+                  "excerpt": "Cross the bridge before seven and eat where the trams turn around.",
+                  "image": "/images/blog/prague-rooftops.webp",
+                  "imageAlt": "The green domes and red roofs of old Prague",
+                  "category": "City guides",
+                  "date": "12 October 2026",
+                  "readTime": "6 min read",
+                  "url": "/travel-guides/guide-details"
+                },
+                {
+                  "id": "night-sky",
+                  "title": "How to photograph a dark sky",
+                  "excerpt": "A tripod, a ten second timer and the four places on our routes with the least light.",
+                  "image": "/images/blog/night-sky.webp",
+                  "imageAlt": "The Milky Way above a snowy mountain ridge",
+                  "category": "Photography",
+                  "date": "29 September 2026",
+                  "readTime": "8 min read",
+                  "url": "/travel-guides/guide-details"
+                }
+              ]
+            },
+            "TravelBlogs2": {
+              "title": "Read",
+              "titleHighlight": "next",
+              "buttonText": "All travel guides",
+              "buttonUrl": "/travel-guides"
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "TravelFaq1": {
+              "title": "Questions",
+              "titleHighlight": "we hear every week",
+              "text": "If yours is not here, ask. A person will answer.",
+              "buttonText": "See all questions",
+              "buttonUrl": "/faq",
+              "questionIds": [
+                "booking-1",
+                "booking-2",
+                "paying-1",
+                "changes-1",
+                "travelling-1"
+              ],
+              "groups": [
+                {
+                  "id": "booking",
+                  "label": "Booking",
+                  "items": [
+                    {
+                      "id": "booking-1",
+                      "question": "When should I book?",
+                      "answer": "Six to nine months ahead for summer and for Japan in spring. Three months is often enough for the rest of the year."
+                    },
+                    {
+                      "id": "booking-2",
+                      "question": "Can you change a package?",
+                      "answer": "Yes. Every package can be made longer, shorter or private. We send a new price within two working days."
+                    },
+                    {
+                      "id": "booking-3",
+                      "question": "Do you book flights?",
+                      "answer": "Yes, or you can book your own and we will plan around them. Flights are quoted separately so you can use points."
+                    },
+                    {
+                      "id": "booking-4",
+                      "question": "Is there a fee for a quote?",
+                      "answer": "No. The first route and any changes before you book are free."
+                    }
+                  ]
+                },
+                {
+                  "id": "paying",
+                  "label": "Paying",
+                  "items": [
+                    {
+                      "id": "paying-1",
+                      "question": "How much is the deposit?",
+                      "answer": "$400 per person for most trips. Cruises and peak season stays may ask for more, and we tell you before you pay."
+                    },
+                    {
+                      "id": "paying-2",
+                      "question": "When is the balance due?",
+                      "answer": "Sixty days before departure. We send a reminder two weeks before that."
+                    },
+                    {
+                      "id": "paying-3",
+                      "question": "Can the price change after I book?",
+                      "answer": "No. Once the deposit is paid, the price of what you booked stays the same."
+                    }
+                  ]
+                },
+                {
+                  "id": "changes",
+                  "label": "Changes",
+                  "items": [
+                    {
+                      "id": "changes-1",
+                      "question": "What if I need to cancel?",
+                      "answer": "Tell us as soon as you can. Charges depend on how close you are to departure and are listed in our cancellation policy."
+                    },
+                    {
+                      "id": "changes-2",
+                      "question": "Can I pass my place to someone else?",
+                      "answer": "Yes, up to 21 days before departure. We charge only what the airline or hotel charges us."
+                    }
+                  ]
+                },
+                {
+                  "id": "travelling",
+                  "label": "Travelling",
+                  "items": [
+                    {
+                      "id": "travelling-1",
+                      "question": "How large are the groups?",
+                      "answer": "Fourteen people at most, and six in a safari vehicle."
+                    },
+                    {
+                      "id": "travelling-2",
+                      "question": "Can I travel alone?",
+                      "answer": "Many people do. We can quote a single room or pair you with another solo traveller on group dates."
+                    },
+                    {
+                      "id": "travelling-3",
+                      "question": "What happens if something goes wrong?",
+                      "answer": "Call the number in your booklet. It is answered at any hour by someone who has your plans in front of them."
+                    }
+                  ]
+                }
+              ]
+            },
+            "TravelFaq2": {
+              "title": "Pick a subject",
+              "titleHighlight": "or read the lot",
+              "text": "If yours is not here, ask. A person will answer.",
+              "buttonText": "Ask a question",
+              "buttonUrl": "/contact-us",
+              "filterLabel": "Choose a subject"
+            }
+          }
+        },
+        "Cta": {
+          "variants": {
+            "TravelCta1": {
+              "title": "Half an hour on the phone beats a week of open tabs.",
+              "text": "Tell us roughly where and roughly when. We will do the rest of the thinking.",
+              "image": "/images/common/cta-desert-road.webp",
+              "imageAlt": "A straight road between red desert cliffs at dusk",
+              "primaryButton": {
+                "text": "Plan a trip",
+                "url": "/plan-your-trip"
+              },
+              "secondaryButton": {
+                "text": "Call +1 0000000000",
+                "url": "tel:+10000000000"
+              }
+            }
+          }
+        },
+        "Included": {
+          "variants": {
+            "TravelIncluded1": {
+              "title": "What is always",
+              "titleHighlight": "in the price",
+              "text": "The same things come with every trip, whether it is a weekend or a month.",
+              "image": "/images/about/half-dome-view.webp",
+              "imageAlt": "A traveller sitting on a rock ledge above Yosemite Valley",
+              "items": [
+                {
+                  "id": "planner",
+                  "title": "One planner",
+                  "text": "The person who plans your trip is the person you call."
+                },
+                {
+                  "id": "rooms",
+                  "title": "Rooms we have seen",
+                  "text": "Somebody here has slept in, or at least inspected, every hotel we use."
+                },
+                {
+                  "id": "price",
+                  "title": "A price that holds",
+                  "text": "Once the deposit is paid, the price does not move."
+                },
+                {
+                  "id": "phone",
+                  "title": "A phone that is answered",
+                  "text": "Day or night while you are away, by someone with your file open."
+                }
+              ]
+            },
+            "TravelIncluded2": {
+              "title": "What every policy",
+              "titleHighlight": "should actually cover",
+              "text": "A cheap policy that leaves out medical evacuation or delayed bags costs more in the end. Check these four lines first.",
+              "image": "/images/services/trip-support.webp",
+              "imageAlt": "A traveller with a suitcase watching a plane take off",
+              "items": [
+                {
+                  "id": "medical",
+                  "title": "Emergency medical and evacuation",
+                  "text": "Look for at least $250,000 in medical cover and full air ambulance repatriation."
+                },
+                {
+                  "id": "cancellation",
+                  "title": "Trip cancellation and curtailment",
+                  "text": "Match the cancellation limit to the full non-refundable cost of your trip."
+                },
+                {
+                  "id": "delays",
+                  "title": "Missed connections and delays",
+                  "text": "Cover for extra hotel nights and meals if weather or an airline delay breaks your route."
+                },
+                {
+                  "id": "baggage",
+                  "title": "Lost bags and essential items",
+                  "text": "Allowances for delayed luggage on arrival as well as lost or damaged belongings."
+                }
+              ]
+            }
+          }
+        },
+        "Values": {
+          "variants": {
+            "TravelValues1": {
+              "title": "Four things",
+              "titleHighlight": "we will not do",
+              "text": "It is easy to say what a travel company promises. These are the habits we avoid.",
+              "items": [
+                {
+                  "id": "pressure",
+                  "title": "Rush you",
+                  "text": "Quotes stay open for fourteen days. No countdown clocks."
+                },
+                {
+                  "id": "hide",
+                  "title": "Hide a cost",
+                  "text": "If something is extra, it is written next to the price."
+                },
+                {
+                  "id": "oversell",
+                  "title": "Oversell a season",
+                  "text": "If it rains in August, we will tell you it rains in August."
+                },
+                {
+                  "id": "fill",
+                  "title": "Overfill a group",
+                  "text": "Fourteen people is the limit, even when the fifteenth asks nicely."
+                }
+              ]
+            },
+            "TravelValues2": {
+              "title": "Four details",
+              "titleHighlight": "people miss in the fine print",
+              "text": "Most declined claims come down to one of these four clauses. We flag them before you pay the deposit.",
+              "items": [
+                {
+                  "id": "timing",
+                  "title": "Buy when you book",
+                  "text": "Pre-existing condition waivers and supplier default cover usually expire 14 days after your deposit."
+                },
+                {
+                  "id": "activities",
+                  "title": "Activities and altitude",
+                  "text": "Standard policies often cap trekking above 3,000 metres or exclude boat excursions."
+                },
+                {
+                  "id": "preexisting",
+                  "title": "Pre-existing conditions",
+                  "text": "Recent changes in medication or referrals must be declared in writing on the certificate."
+                },
+                {
+                  "id": "excess",
+                  "title": "Excess per claim",
+                  "text": "Check whether the deductible applies once per incident or separately to each person."
+                }
+              ]
+            }
+          }
+        },
+        "Timeline": {
+          "variants": {
+            "TravelTimeline1": {
+              "title": "Seventeen years,",
+              "titleHighlight": "briefly",
+              "text": "The short version of how one walking route became a travel company.",
+              "items": [
+                {
+                  "id": "year-2009",
+                  "year": "2009",
+                  "title": "The first walk",
+                  "text": "Nine people, one van and a week in the Dolomites."
+                },
+                {
+                  "id": "year-2013",
+                  "year": "2013",
+                  "title": "Rail joins in",
+                  "text": "We add our first train journey, through the Scottish Highlands."
+                },
+                {
+                  "id": "year-2017",
+                  "year": "2017",
+                  "title": "Main Street",
+                  "text": "The team of five moves into the office we still use."
+                },
+                {
+                  "id": "year-2021",
+                  "year": "2021",
+                  "title": "Small ships",
+                  "text": "Yacht trips in Croatia begin, with 24 guests at most."
+                },
+                {
+                  "id": "year-2026",
+                  "year": "2026",
+                  "title": "Twelve countries",
+                  "text": "Eight planners and 640 trips in a single year."
+                }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "TravelTeam1": {
+              "title": "The people",
+              "titleHighlight": "on the other end of the phone",
+              "text": "Each planner looks after the places they know. You can ask for one by name.",
+              "buttonText": "Meet all eight",
+              "buttonUrl": "/our-planners",
+              "items": [
+                {
+                  "id": "elena-hart",
+                  "name": "Elena Hart",
+                  "role": "Founder, Italy",
+                  "text": "Led walks in the Dolomites for six summers before opening Trevanto.",
+                  "image": "/images/team/member-1.webp",
+                  "imageAlt": "Portrait of Elena Hart"
+                },
+                {
+                  "id": "paul-whitman",
+                  "name": "Paul Whitman",
+                  "role": "Rail Journeys",
+                  "text": "Spent thirty years on the railways and still reads timetables for fun.",
+                  "image": "/images/team/member-2.webp",
+                  "imageAlt": "Portrait of Paul Whitman"
+                },
+                {
+                  "id": "amara-okafor",
+                  "name": "Amara Okafor",
+                  "role": "Kenya and Egypt",
+                  "text": "Grew up in Nairobi and knows which camps are worth the drive.",
+                  "image": "/images/team/member-3.webp",
+                  "imageAlt": "Portrait of Amara Okafor"
+                },
+                {
+                  "id": "theo-lindqvist",
+                  "name": "Theo Lindqvist",
+                  "role": "Iceland and Norway",
+                  "text": "Has driven the Ring Road in every month of the year.",
+                  "image": "/images/team/member-4.webp",
+                  "imageAlt": "Portrait of Theo Lindqvist"
+                },
+                {
+                  "id": "claire-dubois",
+                  "name": "Claire Dubois",
+                  "role": "Canada and Peru",
+                  "text": "Plans our high trails and walks most of them twice.",
+                  "image": "/images/team/member-5.webp",
+                  "imageAlt": "Portrait of Claire Dubois"
+                },
+                {
+                  "id": "marco-bellini",
+                  "name": "Marco Bellini",
+                  "role": "Italy and Turkey",
+                  "text": "Leads our most booked trip and knows every waiter on it.",
+                  "image": "/images/team/member-6.webp",
+                  "imageAlt": "Portrait of Marco Bellini"
+                },
+                {
+                  "id": "rita-sousa",
+                  "name": "Rita Sousa",
+                  "role": "Portugal and Cruises",
+                  "text": "Raised in Porto, happiest on a boat smaller than forty guests.",
+                  "image": "/images/team/member-7.webp",
+                  "imageAlt": "Portrait of Rita Sousa"
+                },
+                {
+                  "id": "daniel-reyes",
+                  "name": "Daniel Reyes",
+                  "role": "Japan, Thailand and Indonesia",
+                  "text": "Lived in Kyoto for eight years and books the small counters.",
+                  "image": "/images/team/member-8.webp",
+                  "imageAlt": "Portrait of Daniel Reyes"
+                }
+              ]
+            }
+          }
+        },
+        "Reviews": {
+          "variants": {
+            "TravelReviews1": {
+              "title": "4.8 out of 5",
+              "titleHighlight": "from 1,120 travellers",
+              "text": "Everyone who travels gets the same short form a week after they land. We publish the averages as they are.",
+              "scores": [
+                {
+                  "id": "planning",
+                  "label": "Planning",
+                  "value": 4.9
+                },
+                {
+                  "id": "stays",
+                  "label": "Hotels and stays",
+                  "value": 4.7
+                },
+                {
+                  "id": "guides",
+                  "label": "Guides and leaders",
+                  "value": 4.9
+                },
+                {
+                  "id": "value",
+                  "label": "Value for money",
+                  "value": 4.6
+                }
+              ],
+              "maxScore": 5
+            }
+          }
+        },
+        "BlogGrid": {
+          "variants": {
+            "TravelBlogGrid1": {
+              "title": "Guides worth",
+              "titleHighlight": "reading before you book",
+              "text": "New ones appear when somebody comes home with something useful to say."
+            }
+          }
+        },
+        "BlogDetail": {
+          "variants": {
+            "TravelBlogDetail1": {
+              "image": "/images/blog/tokyo-shopfront.webp",
+              "imageAlt": "An old wooden shopfront in Tokyo",
+              "author": {
+                "name": "Daniel Reyes",
+                "role": "Planner for Japan, Thailand and Indonesia",
+                "image": "/images/team/member-8.webp",
+                "imageAlt": "Portrait of Daniel Reyes"
+              },
+              "date": "2 December 2026",
+              "readTime": "9 min read",
+              "intro": "Japan is one of the easiest countries in the world to travel in and one of the easiest to over-plan. Most people who write to us have a list of eleven places and nine days. Here is how we bring that down to something you will enjoy.",
+              "sections": [
+                {
+                  "id": "route",
+                  "title": "Choose two cities and one small town",
+                  "text": "Tokyo and Kyoto are enough for a first visit. Between them, add two nights somewhere small: Hakone for baths and mountain views, or Takayama for wooden streets and morning markets. You will remember the small town most."
+                },
+                {
+                  "id": "season",
+                  "title": "Go a week either side of the peak",
+                  "text": "Cherry blossom and autumn colour are worth seeing, and so does everybody else think. Late March and the last week of November are a little calmer and a good deal cheaper than the middle of either season."
+                },
+                {
+                  "id": "trains",
+                  "title": "Buy train tickets one at a time",
+                  "text": "The national rail pass is no longer the bargain it once was. For Tokyo, one mountain town and Kyoto, single tickets usually cost less. Seats can be reserved a month ahead."
+                },
+                {
+                  "id": "early",
+                  "title": "Book these four things early",
+                  "text": "Tickets for the Ghibli Museum, any restaurant with fewer than ten seats, a room with a private bath in Hakone, and the sumo if a tournament is on. Everything else can wait until you arrive."
+                }
+              ],
+              "quote": "Leave one afternoon in each city with nothing in it. That is usually the one people write to us about.",
+              "contentsTitle": "In this guide",
+              "budgetTitle": "What a day costs",
+              "budget": [
+                {
+                  "id": "room",
+                  "label": "Mid-range room",
+                  "value": "$140 to $220"
+                },
+                {
+                  "id": "food",
+                  "label": "Food",
+                  "value": "$45 to $80"
+                },
+                {
+                  "id": "transport",
+                  "label": "Local transport",
+                  "value": "$8 to $12"
+                },
+                {
+                  "id": "entry",
+                  "label": "Temples and museums",
+                  "value": "$10 to $20"
+                }
+              ],
+              "budgetNote": "Per person, two sharing a room, at late 2026 prices.",
+              "cta": {
+                "title": "Want this planned for you?",
+                "text": "Daniel plans our trips to Japan.",
+                "buttonText": "Plan a trip",
+                "buttonUrl": "/plan-your-trip"
+              }
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "TravelServices1": {
+              "title": "Eight things we do,",
+              "titleHighlight": "together or one at a time",
+              "text": "You do not need to book a whole trip to use us. Plenty of people come for one difficult train ticket.",
+              "linkText": "Read more",
+              "items": [
+                {
+                  "id": "planning",
+                  "title": "Tailor-Made Planning",
+                  "text": "A route drawn up from nothing, around your dates, your budget and the people coming with you.",
+                  "image": "/images/services/trip-planning.webp",
+                  "imageAlt": "A notebook, camera and old photographs on a map",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "flights",
+                  "title": "Flights and Fares",
+                  "text": "Sensible connections, decent seats and help using the points you have saved.",
+                  "image": "/images/services/flights.webp",
+                  "imageAlt": "An airliner facing the camera on the tarmac",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "stays",
+                  "title": "Hotels and Villas",
+                  "text": "Places we have walked around ourselves, often with an upgrade or a late checkout.",
+                  "image": "/images/services/stays.webp",
+                  "imageAlt": "A hotel pool surrounded by palms and low villas",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "visas",
+                  "title": "Visas and Paperwork",
+                  "text": "Forms checked, photographs sized and appointments booked in the right order.",
+                  "image": "/images/services/visas.webp",
+                  "imageAlt": "A passport and cameras laid out on a world map",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "self-drive",
+                  "title": "Self-Drive Routes",
+                  "text": "A car that fits the road, a printed route and the good stops marked.",
+                  "image": "/images/services/self-drive.webp",
+                  "imageAlt": "A single-track road winding below green cliffs on Skye",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "dining",
+                  "title": "Restaurants and Tickets",
+                  "text": "Tables, theatre seats and timed entry, confirmed before you fly.",
+                  "image": "/images/services/dining.webp",
+                  "imageAlt": "A woman eating at a warmly lit restaurant table",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "business",
+                  "title": "Business Travel",
+                  "text": "Trips for small companies, with one invoice a month and one number to call.",
+                  "image": "/images/services/business-travel.webp",
+                  "imageAlt": "A traveller reading a station departures board",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "support",
+                  "title": "Support While You Travel",
+                  "text": "A person with your file open, day and night, for as long as you are away.",
+                  "image": "/images/services/trip-support.webp",
+                  "imageAlt": "A traveller with a suitcase watching a plane take off",
+                  "url": "/services/service-details"
+                }
+              ]
+            },
+            "TravelServices2": {
+              "title": "Other ways",
+              "titleHighlight": "we can help",
+              "linkText": "Read more",
+              "serviceIds": [
+                "flights",
+                "stays",
+                "visas",
+                "self-drive"
+              ]
+            },
+            "TravelServices3": {
+              "title": "How we help,",
+              "titleHighlight": "from flights to visas",
+              "text": "You do not need to book a whole tour to use us. Come for a full route or a single piece.",
+              "buttonText": "All services",
+              "buttonUrl": "/services",
+              "linkText": "Read more",
+              "serviceIds": [
+                "planning",
+                "flights",
+                "stays",
+                "visas"
+              ]
+            }
+          }
+        },
+        "ServiceOverview": {
+          "variants": {
+            "TravelServiceOverview1": {
+              "title": "You talk,",
+              "titleHighlight": "we draw the map",
+              "paragraphs": [
+                "It starts with a call of about half an hour. We ask who is coming, what you enjoyed last time and what you would happily never do again. The country is often the last thing we settle.",
+                "Within three working days you have a first route with real hotels and a price. Most people change it twice. There is no charge for the changes."
+              ],
+              "image": "/images/about/map-and-camera.webp",
+              "imageAlt": "A map, a notebook and a camera on a table",
+              "receivesTitle": "What you receive",
+              "receives": [
+                "A day-by-day route with travel times",
+                "Named hotels, with the reason we chose them",
+                "One price, with anything extra listed beside it",
+                "A printed booklet and the same on your phone"
+              ],
+              "feesTitle": "What it costs",
+              "fees": [
+                {
+                  "id": "first",
+                  "label": "First route and price",
+                  "value": "Free"
+                },
+                {
+                  "id": "changes",
+                  "label": "Changes before booking",
+                  "value": "Free"
+                },
+                {
+                  "id": "flights",
+                  "label": "Flights only",
+                  "value": "$35 per ticket"
+                },
+                {
+                  "id": "visas",
+                  "label": "Visa paperwork",
+                  "value": "$60 per person"
+                }
+              ],
+              "buttonText": "Start planning",
+              "buttonUrl": "/plan-your-trip"
+            }
+          }
+        },
+        "VisaHelp": {
+          "variants": {
+            "TravelVisaHelp1": {
+              "title": "Entry rules",
+              "titleHighlight": "for US passport holders",
+              "text": "A guide for holidays of up to 30 days. Rules change, so we check them again for you before you pay a deposit.",
+              "searchLabel": "Find a country",
+              "searchPlaceholder": "Type a country",
+              "emptyText": "That country is not on our list yet. Ask us and we will look it up.",
+              "columns": {
+                "country": "Country",
+                "entry": "What you need",
+                "passport": "Passport validity",
+                "apply": "When to apply"
+              },
+              "items": [
+                {
+                  "id": "italy",
+                  "country": "Italy",
+                  "entry": "No visa for short stays",
+                  "passport": "3 months after leaving",
+                  "apply": "Check for new EU travel authorisation"
+                },
+                {
+                  "id": "portugal",
+                  "country": "Portugal",
+                  "entry": "No visa for short stays",
+                  "passport": "3 months after leaving",
+                  "apply": "Check for new EU travel authorisation"
+                },
+                {
+                  "id": "iceland",
+                  "country": "Iceland",
+                  "entry": "No visa for short stays",
+                  "passport": "3 months after leaving",
+                  "apply": "Check for new EU travel authorisation"
+                },
+                {
+                  "id": "norway",
+                  "country": "Norway",
+                  "entry": "No visa for short stays",
+                  "passport": "3 months after leaving",
+                  "apply": "Check for new EU travel authorisation"
+                },
+                {
+                  "id": "turkey",
+                  "country": "Turkey",
+                  "entry": "No visa for short stays",
+                  "passport": "6 months from arrival",
+                  "apply": "Nothing to apply for"
+                },
+                {
+                  "id": "japan",
+                  "country": "Japan",
+                  "entry": "No visa for short stays",
+                  "passport": "Length of stay",
+                  "apply": "Arrival form online, the week before"
+                },
+                {
+                  "id": "thailand",
+                  "country": "Thailand",
+                  "entry": "No visa for short stays",
+                  "passport": "6 months from arrival",
+                  "apply": "Arrival card online, 3 days before"
+                },
+                {
+                  "id": "indonesia",
+                  "country": "Indonesia",
+                  "entry": "Visa on arrival or e-visa",
+                  "passport": "6 months from arrival",
+                  "apply": "Online, 1 week before"
+                },
+                {
+                  "id": "kenya",
+                  "country": "Kenya",
+                  "entry": "Electronic travel authorisation",
+                  "passport": "6 months from arrival",
+                  "apply": "Online, 2 weeks before"
+                },
+                {
+                  "id": "egypt",
+                  "country": "Egypt",
+                  "entry": "Visa on arrival or e-visa",
+                  "passport": "6 months from arrival",
+                  "apply": "Online, 2 weeks before"
+                },
+                {
+                  "id": "peru",
+                  "country": "Peru",
+                  "entry": "No visa for short stays",
+                  "passport": "6 months from arrival",
+                  "apply": "Nothing to apply for"
+                },
+                {
+                  "id": "canada",
+                  "country": "Canada",
+                  "entry": "No visa for short stays",
+                  "passport": "Length of stay",
+                  "apply": "Nothing to apply for"
+                }
+              ],
+              "note": "This table is general guidance, not legal advice. Always confirm with the embassy or the official government website of the country you are visiting."
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "TravelProcess1": {
+              "title": "From first call",
+              "titleHighlight": "to flight home",
+              "text": "Most trips take two to three weeks to settle. We can be quicker when we have to be.",
+              "image": "/images/about/map-and-camera.webp",
+              "imageAlt": "A map, a notebook and a camera on a table",
+              "items": [
+                {
+                  "id": "talk",
+                  "title": "Talk",
+                  "text": "Half an hour by phone or in the office. Bring a vague idea, that is enough.",
+                  "time": "Day 1"
+                },
+                {
+                  "id": "route",
+                  "title": "See a route",
+                  "text": "A first plan with hotels, trains and a full price, sent by email.",
+                  "time": "Within 3 working days"
+                },
+                {
+                  "id": "book",
+                  "title": "Book it",
+                  "text": "A $400 deposit holds everything. The balance is due 60 days before you go.",
+                  "time": "When you are ready"
+                },
+                {
+                  "id": "go",
+                  "title": "Go",
+                  "text": "Tickets and booklet two weeks ahead, and a number that is answered while you are away.",
+                  "time": "Your dates"
+                }
+              ]
+            },
+            "TravelProcess2": {
+              "title": "Visa paperwork,",
+              "titleHighlight": "in four steps",
+              "text": "We fill in what we can and tell you exactly what we cannot.",
+              "items": [
+                {
+                  "id": "check",
+                  "title": "Check",
+                  "text": "We confirm the current rule for your passport and dates.",
+                  "time": "5 minutes"
+                },
+                {
+                  "id": "collect",
+                  "title": "Collect",
+                  "text": "You send a scan of your passport and a photograph.",
+                  "time": "Same day"
+                },
+                {
+                  "id": "apply",
+                  "title": "Apply",
+                  "text": "We complete the form and you approve it before it goes.",
+                  "time": "1 to 2 days"
+                },
+                {
+                  "id": "carry",
+                  "title": "Carry",
+                  "text": "You receive a printed copy to keep with your passport.",
+                  "time": "Before you fly"
+                }
+              ]
+            },
+            "TravelProcess3": {
+              "title": "If something goes wrong,",
+              "titleHighlight": "in four steps",
+              "text": "Keep these steps handy if a flight is cancelled, a bag goes missing or you need a doctor abroad.",
+              "items": [
+                {
+                  "id": "call",
+                  "title": "Call assistance first",
+                  "text": "Use the 24-hour emergency number on your certificate before major medical bills.",
+                  "time": "Right away"
+                },
+                {
+                  "id": "receipts",
+                  "title": "Keep written proof",
+                  "text": "Ask the airline for a delay letter or the baggage counter for a property irregularity report.",
+                  "time": "At the airport or clinic"
+                },
+                {
+                  "id": "documents",
+                  "title": "Ask us for booking notes",
+                  "text": "We send itemised invoices and cancellation confirmations straight to your email.",
+                  "time": "Same day"
+                },
+                {
+                  "id": "claim",
+                  "title": "Send the claim once home",
+                  "text": "Upload receipts, boarding passes and your insurer reference while the details are fresh.",
+                  "time": "Within 30 days"
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "TravelGallery1": {
+              "title": "Eighteen places",
+              "titleHighlight": "worth the early start",
+              "text": "Select any picture to see it larger.",
+              "filterLabel": "Filter photographs",
+              "allLabel": "Everything",
+              "filters": [
+                {
+                  "id": "coast",
+                  "label": "Coast"
+                },
+                {
+                  "id": "mountains",
+                  "label": "Mountains"
+                },
+                {
+                  "id": "cities",
+                  "label": "Cities"
+                },
+                {
+                  "id": "culture",
+                  "label": "Culture"
+                }
+              ],
+              "viewer": {
+                "label": "Photo viewer",
+                "openLabel": "Open photo: {caption}",
+                "closeLabel": "Close viewer",
+                "previousLabel": "Previous photo",
+                "nextLabel": "Next photo",
+                "countText": "{current} of {total}"
+              },
+              "items": [
+                {
+                  "id": "santorini-evening",
+                  "caption": "Evening in Oia, Santorini",
+                  "category": "coast",
+                  "shape": "wide",
+                  "image": "/images/gallery/santorini-evening.webp",
+                  "imageAlt": "Evening in Oia, Santorini"
+                },
+                {
+                  "id": "istanbul-dusk",
+                  "caption": "The Blue Mosque at dusk",
+                  "category": "cities",
+                  "shape": "tall",
+                  "image": "/images/gallery/istanbul-dusk.webp",
+                  "imageAlt": "The Blue Mosque at dusk"
+                },
+                {
+                  "id": "yosemite-valley",
+                  "caption": "First light in Yosemite Valley",
+                  "category": "mountains",
+                  "shape": "wide",
+                  "image": "/images/gallery/yosemite-valley.webp",
+                  "imageAlt": "First light in Yosemite Valley"
+                },
+                {
+                  "id": "tokyo-lantern",
+                  "caption": "A lantern in Shinjuku, Tokyo",
+                  "category": "cities",
+                  "shape": "wide",
+                  "image": "/images/gallery/tokyo-lantern.webp",
+                  "imageAlt": "A lantern in Shinjuku, Tokyo"
+                },
+                {
+                  "id": "maldives-jetty",
+                  "caption": "Water villas from the air, Maldives",
+                  "category": "coast",
+                  "shape": "tall",
+                  "image": "/images/gallery/maldives-jetty.webp",
+                  "imageAlt": "Water villas from the air, Maldives"
+                },
+                {
+                  "id": "horseshoe-bend",
+                  "caption": "Horseshoe Bend, Arizona",
+                  "category": "mountains",
+                  "shape": "wide",
+                  "image": "/images/gallery/horseshoe-bend.webp",
+                  "imageAlt": "Horseshoe Bend, Arizona"
+                },
+                {
+                  "id": "taj-gateway",
+                  "caption": "The Taj Mahal through a gateway",
+                  "category": "culture",
+                  "shape": "wide",
+                  "image": "/images/gallery/taj-gateway.webp",
+                  "imageAlt": "The Taj Mahal through a gateway"
+                },
+                {
+                  "id": "big-sur-cove",
+                  "caption": "A cove at Big Sur, California",
+                  "category": "coast",
+                  "shape": "wide",
+                  "image": "/images/gallery/big-sur-cove.webp",
+                  "imageAlt": "A cove at Big Sur, California"
+                },
+                {
+                  "id": "bali-water-temple",
+                  "caption": "Ulun Danu temple, Bali",
+                  "category": "culture",
+                  "shape": "tall",
+                  "image": "/images/gallery/bali-water-temple.webp",
+                  "imageAlt": "Ulun Danu temple, Bali"
+                },
+                {
+                  "id": "golden-gate",
+                  "caption": "The Golden Gate from Marin",
+                  "category": "cities",
+                  "shape": "wide",
+                  "image": "/images/gallery/golden-gate.webp",
+                  "imageAlt": "The Golden Gate from Marin"
+                },
+                {
+                  "id": "ninh-binh",
+                  "caption": "A pavilion at Ninh Binh, Vietnam",
+                  "category": "culture",
+                  "shape": "wide",
+                  "image": "/images/gallery/ninh-binh.webp",
+                  "imageAlt": "A pavilion at Ninh Binh, Vietnam"
+                },
+                {
+                  "id": "rio-bay",
+                  "caption": "Sugarloaf and Guanabara Bay, Rio",
+                  "category": "coast",
+                  "shape": "wide",
+                  "image": "/images/gallery/rio-bay.webp",
+                  "imageAlt": "Sugarloaf and Guanabara Bay, Rio"
+                },
+                {
+                  "id": "reef-diver",
+                  "caption": "Yellow snapper on the reef",
+                  "category": "coast",
+                  "shape": "wide",
+                  "image": "/images/gallery/reef-diver.webp",
+                  "imageAlt": "Yellow snapper on the reef"
+                },
+                {
+                  "id": "paris-bridge",
+                  "caption": "Pont Alexandre III, Paris",
+                  "category": "cities",
+                  "shape": "wide",
+                  "image": "/images/gallery/paris-bridge.webp",
+                  "imageAlt": "Pont Alexandre III, Paris"
+                },
+                {
+                  "id": "jungle-waterfall",
+                  "caption": "A waterfall in the rainforest",
+                  "category": "mountains",
+                  "shape": "wide",
+                  "image": "/images/gallery/jungle-waterfall.webp",
+                  "imageAlt": "A waterfall in the rainforest"
+                },
+                {
+                  "id": "chiang-mai-temple",
+                  "caption": "A temple court in Chiang Mai",
+                  "category": "culture",
+                  "shape": "wide",
+                  "image": "/images/gallery/chiang-mai-temple.webp",
+                  "imageAlt": "A temple court in Chiang Mai"
+                },
+                {
+                  "id": "sandbank-boat",
+                  "caption": "A boat on a sandbank",
+                  "category": "coast",
+                  "shape": "wide",
+                  "image": "/images/gallery/sandbank-boat.webp",
+                  "imageAlt": "A boat on a sandbank"
+                },
+                {
+                  "id": "petra-treasury",
+                  "caption": "The Treasury at Petra",
+                  "category": "culture",
+                  "shape": "wide",
+                  "image": "/images/gallery/petra-treasury.webp",
+                  "imageAlt": "The Treasury at Petra"
+                }
+              ]
+            },
+            "TravelGallery2": {
+              "title": "Places we have",
+              "titleHighlight": "recently photographed",
+              "text": "Select any picture to see it larger, or browse the full collection.",
+              "buttonText": "View all photos",
+              "buttonUrl": "/gallery",
+              "viewer": {
+                "label": "Photo viewer",
+                "openLabel": "Open photo: {caption}",
+                "closeLabel": "Close viewer",
+                "previousLabel": "Previous photo",
+                "nextLabel": "Next photo",
+                "countText": "{current} of {total}"
+              }
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "TravelContact1": {
+              "title": "Speak to a planner,",
+              "titleHighlight": "not a menu",
+              "text": "We reply to every message within one working day.",
+              "contactIds": [
+                "phone",
+                "email",
+                "address",
+                "hours"
+              ],
+              "map": {
+                "title": "Map of the Trevanto office on Main Street, New York",
+                "url": "https://www.google.com/maps?q=New+York+NY+10001&output=embed"
+              },
+              "form": {
+                "title": "Send a message",
+                "fields": {
+                  "name": {
+                    "label": "Your name",
+                    "placeholder": "First and last name"
+                  },
+                  "email": {
+                    "label": "Email",
+                    "placeholder": "name@email.com"
+                  },
+                  "phone": {
+                    "label": "Phone",
+                    "placeholder": "+1 0000000000"
+                  },
+                  "topic": {
+                    "label": "What is it about?",
+                    "placeholder": "Choose a subject",
+                    "options": [
+                      "A new trip",
+                      "A trip I have booked",
+                      "Cruises",
+                      "Rail journeys",
+                      "Something else"
+                    ]
+                  },
+                  "message": {
+                    "label": "Message",
+                    "placeholder": "Tell us a little about it"
+                  }
+                },
+                "buttonText": "Send message",
+                "sendingText": "Sending",
+                "closeLabel": "Close message",
+                "success": {
+                  "title": "Thank you, {name}!",
+                  "message": "Your message is with us. A planner will reply within one working day."
+                }
+              }
+            }
+          }
+        },
+        "PlanTrip": {
+          "variants": {
+            "TravelPlanTrip1": {
+              "title": "Tell us the outline.",
+              "titleHighlight": "We fill in the rest",
+              "stepText": "Step {current} of {total}",
+              "backText": "Back",
+              "nextText": "Continue",
+              "submitText": "Send to a planner",
+              "sendingText": "Sending",
+              "closeLabel": "Close message",
+              "steps": [
+                {
+                  "id": "where",
+                  "title": "Where and what"
+                },
+                {
+                  "id": "when",
+                  "title": "When and who"
+                },
+                {
+                  "id": "details",
+                  "title": "Your details"
+                }
+              ],
+              "placesLabel": "Where would you like to go?",
+              "otherPlace": "Not sure yet",
+              "typesLabel": "What kind of trip?",
+              "fields": {
+                "month": {
+                  "label": "Which month?",
+                  "placeholder": "Choose a month",
+                  "options": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December",
+                    "I am flexible"
+                  ]
+                },
+                "length": {
+                  "label": "How long?",
+                  "placeholder": "Choose a length",
+                  "options": [
+                    "A long weekend",
+                    "About a week",
+                    "Ten days",
+                    "Two weeks",
+                    "Longer"
+                  ]
+                },
+                "adults": {
+                  "label": "Adults",
+                  "placeholder": "2"
+                },
+                "children": {
+                  "label": "Children",
+                  "placeholder": "0"
+                },
+                "budget": {
+                  "label": "Budget per person",
+                  "placeholder": "Choose a range",
+                  "options": [
+                    "Under $1,500",
+                    "$1,500 to $3,000",
+                    "$3,000 to $5,000",
+                    "Over $5,000",
+                    "I would like advice"
+                  ]
+                },
+                "name": {
+                  "label": "Your name",
+                  "placeholder": "First and last name"
+                },
+                "email": {
+                  "label": "Email",
+                  "placeholder": "name@email.com"
+                },
+                "phone": {
+                  "label": "Phone",
+                  "placeholder": "+1 0000000000"
+                },
+                "message": {
+                  "label": "Anything else we should know?",
+                  "placeholder": "Special dates, food, pace, places you have already been"
+                }
+              },
+              "success": {
+                "title": "Thank you, {name}!",
+                "message": "Your outline is with us. A planner will call or write within one working day."
+              },
+              "aside": {
+                "title": "What happens next",
+                "items": [
+                  "A planner reads it the same day",
+                  "You have a short call to fill the gaps",
+                  "A first route and price arrive within three working days",
+                  "You change it until it is right, at no cost"
+                ],
+                "helpText": "Rather talk now?",
+                "helpLabel": "+1 0000000000",
+                "helpUrl": "tel:+10000000000"
+              }
+            }
+          }
+        },
+        "GiftCards": {
+          "variants": {
+            "TravelGiftCards1": {
+              "title": "Give someone",
+              "titleHighlight": "a trip to look forward to",
+              "text": "The card arrives by email on the day you choose and can be used on anything we sell.",
+              "amountLabel": "Choose an amount",
+              "currency": "$",
+              "amounts": [
+                100,
+                250,
+                500,
+                1000
+              ],
+              "defaultAmount": 250,
+              "card": {
+                "label": "Gift card",
+                "toLabel": "To",
+                "fallbackName": "Someone lucky",
+                "note": "Valid for three years"
+              },
+              "fields": {
+                "name": {
+                  "label": "Your name",
+                  "placeholder": "First and last name"
+                },
+                "email": {
+                  "label": "Your email",
+                  "placeholder": "name@email.com"
+                },
+                "recipient": {
+                  "label": "Who is it for?",
+                  "placeholder": "Their name"
+                },
+                "recipientEmail": {
+                  "label": "Their email",
+                  "placeholder": "name@email.com"
+                },
+                "date": {
+                  "label": "Send it on",
+                  "placeholder": ""
+                },
+                "message": {
+                  "label": "A short message",
+                  "placeholder": "Optional"
+                }
+              },
+              "buttonText": "Request gift card",
+              "sendingText": "Sending",
+              "closeLabel": "Close message",
+              "success": {
+                "title": "Thank you, {name}!",
+                "message": "We will email you a secure payment link, then send the card on your chosen day."
+              }
+            }
+          }
+        },
+        "GiftTerms": {
+          "variants": {
+            "TravelGiftTerms1": {
+              "title": "The small print,",
+              "titleHighlight": "which is short",
+              "text": "",
+              "items": [
+                {
+                  "id": "use",
+                  "title": "Use it on anything",
+                  "text": "Tours, cruises, rail journeys and services."
+                },
+                {
+                  "id": "split",
+                  "title": "Spend it in parts",
+                  "text": "The balance stays on the card until it is used."
+                },
+                {
+                  "id": "valid",
+                  "title": "Three years to choose",
+                  "text": "We send a reminder before it runs out."
+                },
+                {
+                  "id": "refund",
+                  "title": "Changed your mind?",
+                  "text": "Full refund within 14 days if it has not been used."
+                }
+              ]
+            }
+          }
+        },
+        "LegalContent": {
+          "variants": {
+            "TravelLegal1": {
+              "updatedText": "Last updated 1 December 2026",
+              "contentsTitle": "On this page",
+              "sections": [
+                {
+                  "id": "collect",
+                  "title": "What we collect",
+                  "paragraphs": [
+                    "We keep the details you give us when you ask for a quote or book a trip: your name, contact details, travel dates and preferences, and passport details when a booking needs them.",
+                    "When you use this website we also receive basic technical information, such as your browser type and the pages you open."
+                  ]
+                },
+                {
+                  "id": "use",
+                  "title": "How we use it",
+                  "paragraphs": [
+                    "We use your details to plan, book and support your trip, to send documents and payment reminders, and to reply when you write to us.",
+                    "We send our monthly email only if you have asked for it. Every issue has a link to stop it."
+                  ]
+                },
+                {
+                  "id": "share",
+                  "title": "Who we share it with",
+                  "paragraphs": [
+                    "We pass on only what is needed to the airlines, hotels, rail companies, guides and insurers on your booking. We do not sell personal information."
+                  ]
+                },
+                {
+                  "id": "keep",
+                  "title": "How long we keep it",
+                  "paragraphs": [
+                    "Booking records are kept for seven years for tax and legal reasons. Enquiries that do not become bookings are removed after two years."
+                  ]
+                },
+                {
+                  "id": "rights",
+                  "title": "Your choices",
+                  "paragraphs": [
+                    "You can ask for a copy of what we hold, correct it or ask us to delete it. Write to info@xyz.com and we will answer within thirty days."
+                  ]
+                }
+              ]
+            },
+            "TravelLegal2": {
+              "updatedText": "Last updated 1 December 2026",
+              "contentsTitle": "On this page",
+              "sections": [
+                {
+                  "id": "booking",
+                  "title": "Booking with us",
+                  "paragraphs": [
+                    "A booking is confirmed when we have received your deposit and sent you a written confirmation. Please check names, dates and passport details as soon as it arrives."
+                  ]
+                },
+                {
+                  "id": "price",
+                  "title": "Price and payment",
+                  "paragraphs": [
+                    "The deposit is $400 per person unless your quote says otherwise. The balance is due 60 days before departure. If you book within 60 days, the full amount is due at once.",
+                    "The price of confirmed items does not change after your deposit is paid."
+                  ]
+                },
+                {
+                  "id": "documents",
+                  "title": "Passports, visas and health",
+                  "paragraphs": [
+                    "You are responsible for holding a valid passport and any visa or vaccination you need. We will guide you, but the decision rests with the authorities of each country."
+                  ]
+                },
+                {
+                  "id": "changes-us",
+                  "title": "If we change something",
+                  "paragraphs": [
+                    "Now and then a hotel closes or a timetable moves. We will offer a similar option or, if the change is significant, a full refund of the affected part."
+                  ]
+                },
+                {
+                  "id": "liability",
+                  "title": "Our responsibility",
+                  "paragraphs": [
+                    "We choose our partners with care and will help if something goes wrong. We are not responsible for events outside our control, such as weather, strikes or closed borders."
+                  ]
+                },
+                {
+                  "id": "insurance",
+                  "title": "Insurance",
+                  "paragraphs": [
+                    "We ask every traveller to hold insurance that covers medical care, return travel and cancellation."
+                  ]
+                }
+              ]
+            },
+            "TravelLegal3": {
+              "updatedText": "Last updated 1 December 2026",
+              "contentsTitle": "On this page",
+              "sections": [
+                {
+                  "id": "how",
+                  "title": "How to cancel",
+                  "paragraphs": [
+                    "Call your planner or write to info@xyz.com. The date we receive your message is the date we use."
+                  ]
+                },
+                {
+                  "id": "charges",
+                  "title": "What it costs",
+                  "paragraphs": [
+                    "More than 60 days before departure: the deposit only.",
+                    "Between 60 and 31 days: 40 percent of the trip price.",
+                    "Between 30 and 15 days: 70 percent of the trip price.",
+                    "Fewer than 15 days: the full trip price."
+                  ]
+                },
+                {
+                  "id": "moving",
+                  "title": "Moving your dates",
+                  "paragraphs": [
+                    "You can move a trip once without a fee from us if you tell us more than 60 days ahead. Airline and hotel charges still apply."
+                  ]
+                },
+                {
+                  "id": "special",
+                  "title": "Cruises and peak dates",
+                  "paragraphs": [
+                    "Some cruises and holiday periods have stricter rules. If yours does, it is written on your quote before you pay."
+                  ]
+                },
+                {
+                  "id": "refunds",
+                  "title": "How refunds are paid",
+                  "paragraphs": [
+                    "Refunds go back to the card or account you paid with, normally within ten working days."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Sitemap": {
+          "variants": {
+            "TravelSitemap1": {
+              "groups": [
+                {
+                  "id": "travel",
+                  "title": "Travel",
+                  "links": [
+                    {
+                      "id": "destinations",
+                      "label": "Destinations",
+                      "url": "/destinations"
+                    },
+                    {
+                      "id": "packages",
+                      "label": "Tour Packages",
+                      "url": "/packages"
+                    },
+                    {
+                      "id": "trip-types",
+                      "label": "Trip Types",
+                      "url": "/trip-types"
+                    },
+                    {
+                      "id": "cruises",
+                      "label": "Cruises",
+                      "url": "/cruises"
+                    },
+                    {
+                      "id": "rail-journeys",
+                      "label": "Rail Journeys",
+                      "url": "/rail-journeys"
+                    },
+                    {
+                      "id": "group-departures",
+                      "label": "Group Departures",
+                      "url": "/group-departures"
+                    },
+                    {
+                      "id": "offers",
+                      "label": "Current Offers",
+                      "url": "/offers"
+                    }
+                  ]
+                },
+                {
+                  "id": "planning",
+                  "title": "Planning",
+                  "links": [
+                    {
+                      "id": "plan-your-trip",
+                      "label": "Plan a Trip",
+                      "url": "/plan-your-trip"
+                    },
+                    {
+                      "id": "how-it-works",
+                      "label": "How It Works",
+                      "url": "/how-it-works"
+                    },
+                    {
+                      "id": "when-to-go",
+                      "label": "When to Go",
+                      "url": "/when-to-go"
+                    },
+                    {
+                      "id": "visa-help",
+                      "label": "Visa Help",
+                      "url": "/visa-help"
+                    },
+                    {
+                      "id": "travel-insurance",
+                      "label": "Travel Insurance",
+                      "url": "/travel-insurance"
+                    },
+                    {
+                      "id": "services",
+                      "label": "Services",
+                      "url": "/services"
+                    },
+                    {
+                      "id": "travel-guides",
+                      "label": "Travel Guides",
+                      "url": "/travel-guides"
+                    },
+                    {
+                      "id": "gift-cards",
+                      "label": "Gift Cards",
+                      "url": "/gift-cards"
+                    }
+                  ]
+                },
+                {
+                  "id": "company",
+                  "title": "Company",
+                  "links": [
+                    {
+                      "id": "home",
+                      "label": "Home",
+                      "url": "/"
+                    },
+                    {
+                      "id": "about-us",
+                      "label": "About Us",
+                      "url": "/about-us"
+                    },
+                    {
+                      "id": "our-planners",
+                      "label": "Our Planners",
+                      "url": "/our-planners"
+                    },
+                    {
+                      "id": "reviews",
+                      "label": "Reviews",
+                      "url": "/reviews"
+                    },
+                    {
+                      "id": "gallery",
+                      "label": "Gallery",
+                      "url": "/gallery"
+                    },
+                    {
+                      "id": "faq",
+                      "label": "Questions and Answers",
+                      "url": "/faq"
+                    },
+                    {
+                      "id": "contact-us",
+                      "label": "Contact Us",
+                      "url": "/contact-us"
+                    }
+                  ]
+                },
+                {
+                  "id": "details",
+                  "title": "Details and policies",
+                  "links": [
+                    {
+                      "id": "destination-details",
+                      "label": "Italy",
+                      "url": "/destinations/destination-details"
+                    },
+                    {
+                      "id": "trip-type-details",
+                      "label": "Walking and Trekking",
+                      "url": "/trip-types/trip-type-details"
+                    },
+                    {
+                      "id": "service-details",
+                      "label": "Tailor-Made Planning",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "guide-details",
+                      "label": "A First Trip to Japan",
+                      "url": "/travel-guides/guide-details"
+                    },
+                    {
+                      "id": "privacy-policy",
+                      "label": "Privacy Policy",
+                      "url": "/privacy-policy"
+                    },
+                    {
+                      "id": "terms-and-conditions",
+                      "label": "Terms and Conditions",
+                      "url": "/terms-and-conditions"
+                    },
+                    {
+                      "id": "cancellation-policy",
+                      "label": "Cancellation Policy",
+                      "url": "/cancellation-policy"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "NotFound": {
+          "variants": {
+            "TravelNotFound1": {
+              "code": "404",
+              "title": "This road",
+              "titleHighlight": "does not go anywhere",
+              "text": "The page has moved or never existed. The links below are well signposted.",
+              "image": "/images/common/not-found-dunes.webp",
+              "imageAlt": "Footprints crossing sand dunes in low sun",
+              "primaryButton": {
+                "text": "Back to home",
+                "url": "/"
+              },
+              "secondaryButton": {
+                "text": "See destinations",
+                "url": "/destinations"
+              },
+              "seo": {
+                "title": "Page Not Found",
+                "description": "The page you asked for could not be found."
+              }
+            }
+          }
+        },
+        "DestinationDetail": {
+          "variants": {
+            "TravelDestinationDetail1": {
+              "title": "Italy rewards people",
+              "titleHighlight": "who stay an extra day",
+              "paragraphs": [
+                "Most first trips try to fit Rome, Florence, Venice and the Amalfi Coast into a week. It can be done, and you will mainly remember the stations. We suggest three bases at most, with slow days between them.",
+                "Trains link the big cities in two to three hours, so a car is only worth having in Tuscany, Puglia and the mountains. Book the Uffizi, the Last Supper and the Vatican before you book the flights."
+              ],
+              "image": "/images/hero/manarola-cliffs.webp",
+              "imageAlt": "The coloured houses of Manarola above the sea",
+              "facts": [
+                {
+                  "id": "capital",
+                  "label": "Capital",
+                  "value": "Rome"
+                },
+                {
+                  "id": "currency",
+                  "label": "Currency",
+                  "value": "Euro"
+                },
+                {
+                  "id": "language",
+                  "label": "Language",
+                  "value": "Italian"
+                },
+                {
+                  "id": "time",
+                  "label": "Time zone",
+                  "value": "6 hours ahead of New York"
+                },
+                {
+                  "id": "flight",
+                  "label": "Flight time",
+                  "value": "About 9 hours from New York"
+                },
+                {
+                  "id": "season",
+                  "label": "Best months",
+                  "value": "April to June, September and October"
+                }
+              ]
+            }
+          }
+        },
+        "Regions": {
+          "variants": {
+            "TravelRegions1": {
+              "title": "Four areas",
+              "titleHighlight": "to build a trip around",
+              "text": "Choose two for a week, three for ten days. Nobody needs all four at once.",
+              "items": [
+                {
+                  "id": "venice",
+                  "title": "Venice and the Veneto",
+                  "text": "Two nights at least. Stay in Cannaregio, where people still live.",
+                  "image": "/images/destinations/italy.webp",
+                  "imageAlt": "The Rialto Bridge in Venice with gondolas below"
+                },
+                {
+                  "id": "dolomites",
+                  "title": "The Dolomites",
+                  "text": "Hut lunches, gentle chairlifts and the clearest lakes in the country.",
+                  "image": "/images/hero/lake-braies.webp",
+                  "imageAlt": "A rowing boat on the green water of Lake Braies"
+                },
+                {
+                  "id": "rome",
+                  "title": "Rome",
+                  "text": "Give it three full days and see the ancient sites after four o'clock.",
+                  "image": "/images/package/st-peters-rome.webp",
+                  "imageAlt": "St Peter's Basilica beyond the Tiber"
+                },
+                {
+                  "id": "vatican",
+                  "title": "Vatican City",
+                  "text": "Half a day, early, with a guide who knows the side entrance.",
+                  "image": "/images/package/st-peters-square.webp",
+                  "imageAlt": "St Peter's Square seen from the dome"
+                }
+              ]
+            }
+          }
+        },
+        "TripTypeDetail": {
+          "variants": {
+            "TravelTripTypeDetail1": {
+              "title": "Walk all morning,",
+              "titleHighlight": "eat well all evening",
+              "paragraphs": [
+                "Our walking trips are for people who like hills but not hardship. You carry a day pack. Everything else goes ahead by van and is in your room when you arrive.",
+                "Guided trips have one leader for every eight walkers. Self-guided trips come with maps, notes written by the planner who walked the route, and a phone number that is answered."
+              ],
+              "image": "/images/trip-types/walking-trekking.webp",
+              "imageAlt": "Hikers on a mountain trail below snowy peaks",
+              "packTitle": "What we ask you to bring",
+              "pack": [
+                "Boots you have already worn in",
+                "A waterproof jacket and one warm layer",
+                "A day pack of 20 to 30 litres",
+                "A refillable bottle of at least one litre"
+              ]
+            }
+          }
+        },
+        "Grades": {
+          "variants": {
+            "TravelGrades1": {
+              "title": "How we grade a walk,",
+              "titleHighlight": "without the bravado",
+              "text": "Grades describe an average day, not the hardest one.",
+              "columns": {
+                "grade": "Grade",
+                "distance": "Distance a day",
+                "climb": "Climb a day",
+                "suits": "Good for"
+              },
+              "items": [
+                {
+                  "id": "easy",
+                  "grade": "Easy",
+                  "distance": "4 to 6 miles",
+                  "climb": "Under 800 ft",
+                  "suits": "Anyone who walks at weekends"
+                },
+                {
+                  "id": "moderate",
+                  "grade": "Moderate",
+                  "distance": "6 to 10 miles",
+                  "climb": "800 to 2,000 ft",
+                  "suits": "Regular hill walkers"
+                },
+                {
+                  "id": "hard",
+                  "grade": "Demanding",
+                  "distance": "9 to 14 miles",
+                  "climb": "2,000 to 3,500 ft",
+                  "suits": "Fit walkers used to long days"
+                },
+                {
+                  "id": "trek",
+                  "grade": "Trek",
+                  "distance": "8 to 13 miles",
+                  "climb": "Up to 4,000 ft",
+                  "suits": "People happy with huts and altitude"
+                }
+              ]
+            }
+          }
+        },
+        "SeasonChart": {
+          "variants": {
+            "TravelSeasonChart1": {
+              "title": "The year",
+              "titleHighlight": "at a glance",
+              "text": "Based on weather, crowds and what is open. The best month is not always the busiest.",
+              "countryLabel": "Country",
+              "legend": [
+                {
+                  "id": "best",
+                  "label": "Best time"
+                },
+                {
+                  "id": "good",
+                  "label": "Good, with trade-offs"
+                },
+                {
+                  "id": "quiet",
+                  "label": "Possible, not our first choice"
+                }
+              ],
+              "months": [
+                {
+                  "id": "january",
+                  "name": "January",
+                  "short": "Jan"
+                },
+                {
+                  "id": "february",
+                  "name": "February",
+                  "short": "Feb"
+                },
+                {
+                  "id": "march",
+                  "name": "March",
+                  "short": "Mar"
+                },
+                {
+                  "id": "april",
+                  "name": "April",
+                  "short": "Apr"
+                },
+                {
+                  "id": "may",
+                  "name": "May",
+                  "short": "May"
+                },
+                {
+                  "id": "june",
+                  "name": "June",
+                  "short": "Jun"
+                },
+                {
+                  "id": "july",
+                  "name": "July",
+                  "short": "Jul"
+                },
+                {
+                  "id": "august",
+                  "name": "August",
+                  "short": "Aug"
+                },
+                {
+                  "id": "september",
+                  "name": "September",
+                  "short": "Sep"
+                },
+                {
+                  "id": "october",
+                  "name": "October",
+                  "short": "Oct"
+                },
+                {
+                  "id": "november",
+                  "name": "November",
+                  "short": "Nov"
+                },
+                {
+                  "id": "december",
+                  "name": "December",
+                  "short": "Dec"
+                }
+              ]
+            }
+          }
+        },
+        "Cruises": {
+          "variants": {
+            "TravelCruises1": {
+              "title": "Four waters,",
+              "titleHighlight": "four very different ships",
+              "text": "We tell you which deck to avoid, plan the days ashore and stay on the line if the weather changes the route.",
+              "labels": {
+                "length": "Length",
+                "from": "Sails from",
+                "size": "Guests",
+                "season": "Season",
+                "price": "From",
+                "currency": "$",
+                "perPerson": "per person",
+                "button": "Ask about this cruise"
+              },
+              "items": [
+                {
+                  "id": "caribbean",
+                  "title": "Caribbean Islands",
+                  "text": "Seven nights from Miami with calls at Nassau, San Juan and St Thomas.",
+                  "image": "/images/cruises/caribbean-port.webp",
+                  "imageAlt": "Cruise ships docked at Nassau seen from the air",
+                  "length": "7 nights",
+                  "from": "Miami",
+                  "size": "2,900",
+                  "season": "November to April",
+                  "price": 1240,
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "mediterranean",
+                  "title": "Western Mediterranean",
+                  "text": "Barcelona to Rome by way of Provence, Corsica and Naples.",
+                  "image": "/images/cruises/mediterranean-sunset.webp",
+                  "imageAlt": "A cruise ship sailing towards an orange sunset",
+                  "length": "8 nights",
+                  "from": "Barcelona",
+                  "size": "900",
+                  "season": "May to October",
+                  "price": 2180,
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "adriatic",
+                  "title": "Croatia by Small Yacht",
+                  "text": "Split to Dubrovnik with a swim stop every day and a mooring in town each night.",
+                  "image": "/images/cruises/adriatic-yacht.webp",
+                  "imageAlt": "A white motor yacht off a wooded coast",
+                  "length": "7 nights",
+                  "from": "Split",
+                  "size": "24",
+                  "season": "May to September",
+                  "price": 2760,
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "ha-long",
+                  "title": "Ha Long and Lan Ha Bay",
+                  "text": "Three slow nights among limestone islands, with kayaks and a very good kitchen.",
+                  "image": "/images/cruises/ha-long-boats.webp",
+                  "imageAlt": "Boats among the limestone islands of Ha Long Bay",
+                  "length": "3 nights",
+                  "from": "Hanoi",
+                  "size": "40",
+                  "season": "October to April",
+                  "price": 690,
+                  "url": "/plan-your-trip"
+                }
+              ]
+            }
+          }
+        },
+        "CabinGuide": {
+          "variants": {
+            "TravelCabinGuide1": {
+              "title": "Which cabin?",
+              "titleHighlight": "A short answer",
+              "text": "The gap between cabin types is often larger than the gap between ships.",
+              "items": [
+                {
+                  "id": "inside",
+                  "title": "Inside",
+                  "text": "The cheapest and the darkest. Fine if you only go there to sleep."
+                },
+                {
+                  "id": "window",
+                  "title": "Ocean view",
+                  "text": "A fixed window. Choose midships on a low deck if you feel the motion."
+                },
+                {
+                  "id": "balcony",
+                  "title": "Balcony",
+                  "text": "Worth it on scenic routes such as Norway, Alaska and Croatia."
+                },
+                {
+                  "id": "suite",
+                  "title": "Suite",
+                  "text": "More space, earlier boarding and, on many ships, a separate restaurant."
+                }
+              ]
+            }
+          }
+        },
+        "RailJourneys": {
+          "variants": {
+            "TravelRailJourneys1": {
+              "title": "Four lines",
+              "titleHighlight": "worth the slower ticket",
+              "text": "Seats are reserved on the side with the view, and your bags travel by road where the steps are steep.",
+              "labels": {
+                "length": "Length",
+                "season": "Runs",
+                "price": "From",
+                "currency": "$",
+                "perPerson": "per person",
+                "button": "Ask about this journey"
+              },
+              "items": [
+                {
+                  "id": "highlands",
+                  "title": "The West Highland Line",
+                  "text": "Glasgow to the sea over the Glenfinnan Viaduct, with nights in Fort William and on Skye.",
+                  "image": "/images/rail/highland-viaduct.webp",
+                  "imageAlt": "A steam train crossing a stone viaduct in the hills",
+                  "route": [
+                    "Glasgow",
+                    "Fort William",
+                    "Mallaig",
+                    "Skye"
+                  ],
+                  "length": "6 days",
+                  "season": "April to October",
+                  "price": 1890,
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "heritage",
+                  "title": "England by Steam",
+                  "text": "Preserved railways, village inns and a footplate visit for those who ask nicely.",
+                  "image": "/images/rail/heritage-steam.webp",
+                  "imageAlt": "A steam engine pulling green carriages through woodland",
+                  "route": [
+                    "London",
+                    "Cotswolds",
+                    "Severn Valley",
+                    "York"
+                  ],
+                  "length": "7 days",
+                  "season": "May to September",
+                  "price": 2120,
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "new-england",
+                  "title": "New England in Autumn",
+                  "text": "Mountain railroads through New Hampshire and Vermont in the two best weeks of colour.",
+                  "image": "/images/rail/autumn-railway.webp",
+                  "imageAlt": "A train curving through orange autumn hills",
+                  "route": [
+                    "Boston",
+                    "North Conway",
+                    "Crawford Notch",
+                    "Burlington"
+                  ],
+                  "length": "7 days",
+                  "season": "September to October",
+                  "price": 2340,
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "grand-stations",
+                  "title": "Northern Cities and Stations",
+                  "text": "Four cities linked by the great Victorian train halls, with a hotel inside one of them.",
+                  "image": "/images/rail/grand-station.webp",
+                  "imageAlt": "Trains beneath the glass roof of a Victorian station",
+                  "route": [
+                    "Manchester",
+                    "Leeds",
+                    "Newcastle",
+                    "Edinburgh"
+                  ],
+                  "length": "5 days",
+                  "season": "All year",
+                  "price": 1280,
+                  "url": "/plan-your-trip"
+                }
+              ]
+            }
+          }
+        },
+        "GroupDepartures": {
+          "variants": {
+            "TravelGroupDepartures1": {
+              "title": "Dates for 2027,",
+              "titleHighlight": "and who leads them",
+              "text": "A deposit of $400 holds a place. Departures run once four people have booked.",
+              "columns": {
+                "date": "Leaves",
+                "trip": "Trip",
+                "days": "Length",
+                "leader": "Tour leader",
+                "price": "Price",
+                "places": "Places"
+              },
+              "daysText": "{count} days",
+              "currency": "$",
+              "placesText": "{count} left",
+              "fullText": "Full",
+              "buttonText": "Book",
+              "waitText": "Waitlist",
+              "buttonUrl": "/plan-your-trip",
+              "items": [
+                {
+                  "id": "mar",
+                  "date": "20 Mar 2027",
+                  "packageId": "japan-golden-route",
+                  "leader": "Hana Mori",
+                  "places": 2
+                },
+                {
+                  "id": "apr",
+                  "date": "10 Apr 2027",
+                  "packageId": "istanbul-cappadocia",
+                  "leader": "Elif Kaya",
+                  "places": 6
+                },
+                {
+                  "id": "may",
+                  "date": "8 May 2027",
+                  "packageId": "italy-by-rail",
+                  "leader": "Marco Bellini",
+                  "places": 5
+                },
+                {
+                  "id": "may-2",
+                  "date": "22 May 2027",
+                  "packageId": "portugal-coast",
+                  "leader": "Rita Sousa",
+                  "places": 8
+                },
+                {
+                  "id": "jun",
+                  "date": "12 Jun 2027",
+                  "packageId": "iceland-ring-road",
+                  "leader": "Jón Arnarson",
+                  "places": 0
+                },
+                {
+                  "id": "jul",
+                  "date": "17 Jul 2027",
+                  "packageId": "canadian-rockies",
+                  "leader": "Claire Dubois",
+                  "places": 7
+                },
+                {
+                  "id": "aug",
+                  "date": "7 Aug 2027",
+                  "packageId": "sacred-valley",
+                  "leader": "Luis Quispe",
+                  "places": 3
+                },
+                {
+                  "id": "sep",
+                  "date": "11 Sep 2027",
+                  "packageId": "kenya-safari",
+                  "leader": "Joseph Kimani",
+                  "places": 2
+                },
+                {
+                  "id": "oct",
+                  "date": "9 Oct 2027",
+                  "packageId": "nile-valley",
+                  "leader": "Rania Haddad",
+                  "places": 9
+                },
+                {
+                  "id": "nov",
+                  "date": "13 Nov 2027",
+                  "packageId": "andaman-islands",
+                  "leader": "Niran Chai",
+                  "places": 4
+                }
+              ]
+            }
+          }
+        },
+        "Offers": {
+          "variants": {
+            "TravelOffers1": {
+              "title": "Six trips",
+              "titleHighlight": "at a better price",
+              "text": "Short breaks and one-offs, many of them outside our usual twelve countries. When the date passes, the offer goes.",
+              "labels": {
+                "days": "days",
+                "save": "Save {amount}",
+                "ends": "Book by {date}",
+                "currency": "$",
+                "perPerson": "per person",
+                "button": "Request this offer"
+              },
+              "items": [
+                {
+                  "id": "maldives",
+                  "title": "Maldives in the Quiet Season",
+                  "text": "Five nights in a water villa with breakfast and dinner.",
+                  "image": "/images/offers/maldives-villas.webp",
+                  "imageAlt": "A ring of water villas in a turquoise lagoon",
+                  "days": 6,
+                  "was": 3290,
+                  "now": 2590,
+                  "ends": "31 January 2027",
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "amsterdam",
+                  "title": "Amsterdam Long Weekend",
+                  "text": "Three nights on the canals with museum tickets.",
+                  "image": "/images/offers/amsterdam-canal.webp",
+                  "imageAlt": "Amsterdam canal houses on a grey evening",
+                  "days": 4,
+                  "was": 980,
+                  "now": 790,
+                  "ends": "28 February 2027",
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "madrid",
+                  "title": "Madrid and Toledo",
+                  "text": "Four nights, a tapas evening and a day in Toledo.",
+                  "image": "/images/offers/madrid-gran-via.webp",
+                  "imageAlt": "The rooftops of central Madrid in late sun",
+                  "days": 5,
+                  "was": 1120,
+                  "now": 890,
+                  "ends": "28 February 2027",
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "london",
+                  "title": "London Theatre Break",
+                  "text": "Three nights, two shows and a river cruise.",
+                  "image": "/images/offers/london-big-ben.webp",
+                  "imageAlt": "Big Ben and a red bus at dusk",
+                  "days": 4,
+                  "was": 1260,
+                  "now": 1040,
+                  "ends": "15 March 2027",
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "china",
+                  "title": "Beijing and the Great Wall",
+                  "text": "Six nights with a dawn walk on the wall.",
+                  "image": "/images/offers/great-wall.webp",
+                  "imageAlt": "The Great Wall running through autumn forest",
+                  "days": 7,
+                  "was": 2380,
+                  "now": 1940,
+                  "ends": "31 March 2027",
+                  "url": "/plan-your-trip"
+                },
+                {
+                  "id": "sydney",
+                  "title": "Sydney and the Blue Mountains",
+                  "text": "Seven nights with harbour ferries and a bush walk.",
+                  "image": "/images/offers/sydney-harbour.webp",
+                  "imageAlt": "Sydney Harbour with the Opera House and ferries",
+                  "days": 8,
+                  "was": 3640,
+                  "now": 3090,
+                  "ends": "30 April 2027",
+                  "url": "/plan-your-trip"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "TravelHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "TravelHero1"
+                },
+                {
+                  "key": "AboutUs",
+                  "component": "TravelAboutUs1"
+                },
+                {
+                  "key": "Destinations",
+                  "component": "TravelDestinations1"
+                },
+                {
+                  "key": "Packages",
+                  "component": "TravelPackages1"
+                },
+                {
+                  "key": "Services",
+                  "component": "TravelServices3"
+                },
+                {
+                  "key": "Gallery",
+                  "component": "TravelGallery2"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "TravelTestimonials1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "TravelBlogs1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "about-us": {
+              "components": [
+                {
+                  "key": "AboutUs",
+                  "component": "TravelAboutUs1"
+                },
+                {
+                  "key": "Values",
+                  "component": "TravelValues1"
+                },
+                {
+                  "key": "Timeline",
+                  "component": "TravelTimeline1"
+                },
+                {
+                  "key": "Team",
+                  "component": "TravelTeam1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "destinations": {
+              "components": [
+                {
+                  "key": "Destinations",
+                  "component": "TravelDestinations2"
+                },
+                {
+                  "key": "BestTime",
+                  "component": "TravelBestTime1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "destinations/[slug]": {
+              "components": [
+                {
+                  "key": "DestinationDetail",
+                  "component": "TravelDestinationDetail1"
+                },
+                {
+                  "key": "Regions",
+                  "component": "TravelRegions1"
+                },
+                {
+                  "key": "Journey",
+                  "component": "TravelJourney1"
+                },
+                {
+                  "key": "Packages",
+                  "component": "TravelPackages5"
+                }
+              ]
+            },
+            "packages": {
+              "components": [
+                {
+                  "key": "Packages",
+                  "component": "TravelPackages2"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "trip-types": {
+              "components": [
+                {
+                  "key": "TripTypes",
+                  "component": "TravelTripTypes2"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "trip-types/[slug]": {
+              "components": [
+                {
+                  "key": "TripTypeDetail",
+                  "component": "TravelTripTypeDetail1"
+                },
+                {
+                  "key": "Grades",
+                  "component": "TravelGrades1"
+                },
+                {
+                  "key": "Packages",
+                  "component": "TravelPackages4"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "cruises": {
+              "components": [
+                {
+                  "key": "Cruises",
+                  "component": "TravelCruises1"
+                },
+                {
+                  "key": "CabinGuide",
+                  "component": "TravelCabinGuide1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "rail-journeys": {
+              "components": [
+                {
+                  "key": "RailJourneys",
+                  "component": "TravelRailJourneys1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "group-departures": {
+              "components": [
+                {
+                  "key": "GroupDepartures",
+                  "component": "TravelGroupDepartures1"
+                },
+                {
+                  "key": "Included",
+                  "component": "TravelIncluded1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "offers": {
+              "components": [
+                {
+                  "key": "Offers",
+                  "component": "TravelOffers1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "Services",
+                  "component": "TravelServices1"
+                },
+                {
+                  "key": "Process",
+                  "component": "TravelProcess1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "services/[slug]": {
+              "components": [
+                {
+                  "key": "ServiceOverview",
+                  "component": "TravelServiceOverview1"
+                },
+                {
+                  "key": "Process",
+                  "component": "TravelProcess1"
+                },
+                {
+                  "key": "Services",
+                  "component": "TravelServices2"
+                }
+              ]
+            },
+            "visa-help": {
+              "components": [
+                {
+                  "key": "VisaHelp",
+                  "component": "TravelVisaHelp1"
+                },
+                {
+                  "key": "Process",
+                  "component": "TravelProcess2"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "travel-insurance": {
+              "components": [
+                {
+                  "key": "Included",
+                  "component": "TravelIncluded2"
+                },
+                {
+                  "key": "Values",
+                  "component": "TravelValues2"
+                },
+                {
+                  "key": "Process",
+                  "component": "TravelProcess3"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "when-to-go": {
+              "components": [
+                {
+                  "key": "SeasonChart",
+                  "component": "TravelSeasonChart1"
+                },
+                {
+                  "key": "BestTime",
+                  "component": "TravelBestTime1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "how-it-works": {
+              "components": [
+                {
+                  "key": "Process",
+                  "component": "TravelProcess1"
+                },
+                {
+                  "key": "Included",
+                  "component": "TravelIncluded1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "gallery": {
+              "components": [
+                {
+                  "key": "Gallery",
+                  "component": "TravelGallery1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "our-planners": {
+              "components": [
+                {
+                  "key": "Team",
+                  "component": "TravelTeam1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "reviews": {
+              "components": [
+                {
+                  "key": "Reviews",
+                  "component": "TravelReviews1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "travel-guides": {
+              "components": [
+                {
+                  "key": "BlogGrid",
+                  "component": "TravelBlogGrid1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "travel-guides/[slug]": {
+              "components": [
+                {
+                  "key": "BlogDetail",
+                  "component": "TravelBlogDetail1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "TravelBlogs2"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq2"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "contact-us": {
+              "components": [
+                {
+                  "key": "Contact",
+                  "component": "TravelContact1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq1"
+                }
+              ]
+            },
+            "plan-your-trip": {
+              "components": [
+                {
+                  "key": "PlanTrip",
+                  "component": "TravelPlanTrip1"
+                },
+                {
+                  "key": "Included",
+                  "component": "TravelIncluded1"
+                }
+              ]
+            },
+            "gift-cards": {
+              "components": [
+                {
+                  "key": "GiftCards",
+                  "component": "TravelGiftCards1"
+                },
+                {
+                  "key": "GiftTerms",
+                  "component": "TravelGiftTerms1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "TravelLegal1"
+                }
+              ]
+            },
+            "terms-and-conditions": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "TravelLegal2"
+                }
+              ]
+            },
+            "cancellation-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "TravelLegal3"
+                }
+              ]
+            },
+            "sitemap": {
+              "components": [
+                {
+                  "key": "Sitemap",
+                  "component": "TravelSitemap1"
+                }
+              ]
+            },
+            "not-found": {
+              "components": [
+                {
+                  "key": "NotFound",
+                  "component": "TravelNotFound1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
